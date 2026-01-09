@@ -1,0 +1,917 @@
+[0.000000] (-) TimerEvent: {}
+[0.000082] (data_collection) JobQueued: {'identifier': 'data_collection', 'dependencies': OrderedDict()}
+[0.000095] (moveit_servo) JobQueued: {'identifier': 'moveit_servo', 'dependencies': OrderedDict()}
+[0.000215] (ur5_description) JobQueued: {'identifier': 'ur5_description', 'dependencies': OrderedDict()}
+[0.000223] (ur5_moveit_config) JobQueued: {'identifier': 'ur5_moveit_config', 'dependencies': OrderedDict([('ur5_description', '/home/robot/code/ur5_simulation/install/ur5_description')])}
+[0.000348] (ur5_description) JobStarted: {'identifier': 'ur5_description'}
+[0.003476] (data_collection) JobStarted: {'identifier': 'data_collection'}
+[0.006335] (moveit_servo) JobStarted: {'identifier': 'moveit_servo'}
+[0.010828] (ur5_description) JobProgress: {'identifier': 'ur5_description', 'progress': 'cmake'}
+[0.011208] (ur5_description) Command: {'cmd': ['/usr/bin/cmake', '/home/robot/code/ur5_simulation/ur5_simulation/src/ur5_description', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/robot/code/ur5_simulation/install/ur5_description'], 'cwd': '/home/robot/code/ur5_simulation/build/ur5_description', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('ROS_LIB_PATH', '/opt/ros/humble/lib'), ('CONDA_PROMPT_MODIFIER', ''), ('HTTPS_PROXY', 'http://127.0.0.1:7897/'), ('no_proxy', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'robot'), ('all_proxy', 'socks://127.0.0.1:7897/'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/lib:/usr/local/lib:/usr/lib:/lib:/usr/lib/x86_64-linux-gnu:/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/nvidia/cu13/lib:/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/isaacsim/exts/isaacsim.ros2.bridge/humble/lib'), ('HOME', '/home/robot'), ('CHROME_DESKTOP', 'code-url-handler.desktop'), ('CONDA_SHLVL', '0'), ('TERM_PROGRAM_VERSION', '1.86.2'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('HF_ENDPOINT', 'https://hf-mirror.com'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '2299'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2575'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=9c201294579a02f0d91e19c96959ced7'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/robot/miniforge3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3536086'), ('isaac_sim_package_path', '/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/isaacsim'), ('IM_CONFIG_PHASE', '1'), ('https_proxy', 'http://127.0.0.1:7897/'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'robot'), ('ALL_PROXY', 'socks://127.0.0.1:7897/'), ('ISAAC_ROS2_BRIDGE', '/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/isaacsim/exts/isaacsim.ros2.bridge/humble/lib'), ('http_proxy', 'http://127.0.0.1:7897/'), ('JOURNAL_STREAM', '8:20623'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'robot'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ISAAC_ROS_WS', '/home/robot/workspaces/isaac_ros-dev'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/robot/miniforge3/condabin:/opt/ros/humble/bin:/home/robot/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/robot-System:@/tmp/.ICE-unix/2575,unix/robot-System:/tmp/.ICE-unix/2575'), ('INVOCATION_ID', 'ce336a7dede64e758ab60d6c8dd27d4b'), ('XDG_MENU_PREFIX', 'gnome-'), ('MUJOCO_DIR', '/home/robot/software/mujoco-3.3.7'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/afed831d_b9ff_4db0_9d96_27f680d9fffb'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('MAMBA_ROOT_PREFIX', '/home/robot/miniforge3'), ('DISPLAY', ':1'), ('SYSTEM_LIB_PATH', '/usr/local/lib:/usr/lib:/lib:/usr/lib/x86_64-linux-gnu'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('RMW_IMPLEMENTATION', 'rmw_fastrtps_cpp'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-5ae5784c9c.sock'), ('GNOME_TERMINAL_SERVICE', ':1.13016'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('XML_CATALOG_FILES', 'file:///home/robot/miniforge3/etc/xml/catalog file:///etc/xml/catalog file:///home/robot/miniforge3/etc/xml/catalog file:///etc/xml/catalog'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/robot/miniforge3/bin/python'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', ''), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('_CONDA_EXE', '/home/robot/miniforge3/bin/conda'), ('MAMBA_EXE', '/home/robot/miniforge3/bin/mamba'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/robot/code/ur5_simulation/build/ur5_description'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/robot/miniforge3/bin/conda'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=9c201294579a02f0d91e19c96959ced7'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7897/'), ('CUDA_LIB_PATH', '/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/nvidia/cu13/lib'), ('CONDA_PREFIX', ''), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.013355] (data_collection) JobProgress: {'identifier': 'data_collection', 'progress': 'cmake'}
+[0.013577] (data_collection) Command: {'cmd': ['/usr/bin/cmake', '/home/robot/code/ur5_simulation/ur5_simulation/src/data_collection', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/robot/code/ur5_simulation/install/data_collection'], 'cwd': '/home/robot/code/ur5_simulation/build/data_collection', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('ROS_LIB_PATH', '/opt/ros/humble/lib'), ('CONDA_PROMPT_MODIFIER', ''), ('HTTPS_PROXY', 'http://127.0.0.1:7897/'), ('no_proxy', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'robot'), ('all_proxy', 'socks://127.0.0.1:7897/'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/lib:/usr/local/lib:/usr/lib:/lib:/usr/lib/x86_64-linux-gnu:/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/nvidia/cu13/lib:/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/isaacsim/exts/isaacsim.ros2.bridge/humble/lib'), ('HOME', '/home/robot'), ('CHROME_DESKTOP', 'code-url-handler.desktop'), ('CONDA_SHLVL', '0'), ('TERM_PROGRAM_VERSION', '1.86.2'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('HF_ENDPOINT', 'https://hf-mirror.com'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '2299'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2575'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=9c201294579a02f0d91e19c96959ced7'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/robot/miniforge3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3536086'), ('isaac_sim_package_path', '/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/isaacsim'), ('IM_CONFIG_PHASE', '1'), ('https_proxy', 'http://127.0.0.1:7897/'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'robot'), ('ALL_PROXY', 'socks://127.0.0.1:7897/'), ('ISAAC_ROS2_BRIDGE', '/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/isaacsim/exts/isaacsim.ros2.bridge/humble/lib'), ('http_proxy', 'http://127.0.0.1:7897/'), ('JOURNAL_STREAM', '8:20623'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'robot'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ISAAC_ROS_WS', '/home/robot/workspaces/isaac_ros-dev'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/robot/miniforge3/condabin:/opt/ros/humble/bin:/home/robot/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/robot-System:@/tmp/.ICE-unix/2575,unix/robot-System:/tmp/.ICE-unix/2575'), ('INVOCATION_ID', 'ce336a7dede64e758ab60d6c8dd27d4b'), ('XDG_MENU_PREFIX', 'gnome-'), ('MUJOCO_DIR', '/home/robot/software/mujoco-3.3.7'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/afed831d_b9ff_4db0_9d96_27f680d9fffb'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('MAMBA_ROOT_PREFIX', '/home/robot/miniforge3'), ('DISPLAY', ':1'), ('SYSTEM_LIB_PATH', '/usr/local/lib:/usr/lib:/lib:/usr/lib/x86_64-linux-gnu'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('RMW_IMPLEMENTATION', 'rmw_fastrtps_cpp'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-5ae5784c9c.sock'), ('GNOME_TERMINAL_SERVICE', ':1.13016'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('XML_CATALOG_FILES', 'file:///home/robot/miniforge3/etc/xml/catalog file:///etc/xml/catalog file:///home/robot/miniforge3/etc/xml/catalog file:///etc/xml/catalog'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/robot/miniforge3/bin/python'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', ''), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('_CONDA_EXE', '/home/robot/miniforge3/bin/conda'), ('MAMBA_EXE', '/home/robot/miniforge3/bin/mamba'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/robot/code/ur5_simulation/build/data_collection'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/robot/miniforge3/bin/conda'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=9c201294579a02f0d91e19c96959ced7'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7897/'), ('CUDA_LIB_PATH', '/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/nvidia/cu13/lib'), ('CONDA_PREFIX', ''), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.014727] (moveit_servo) JobProgress: {'identifier': 'moveit_servo', 'progress': 'cmake'}
+[0.015107] (moveit_servo) Command: {'cmd': ['/usr/bin/cmake', '/home/robot/code/ur5_simulation/ur5_simulation/src/moveit_servo', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/robot/code/ur5_simulation/install/moveit_servo'], 'cwd': '/home/robot/code/ur5_simulation/build/moveit_servo', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('ROS_LIB_PATH', '/opt/ros/humble/lib'), ('CONDA_PROMPT_MODIFIER', ''), ('HTTPS_PROXY', 'http://127.0.0.1:7897/'), ('no_proxy', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'robot'), ('all_proxy', 'socks://127.0.0.1:7897/'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/lib:/usr/local/lib:/usr/lib:/lib:/usr/lib/x86_64-linux-gnu:/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/nvidia/cu13/lib:/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/isaacsim/exts/isaacsim.ros2.bridge/humble/lib'), ('HOME', '/home/robot'), ('CHROME_DESKTOP', 'code-url-handler.desktop'), ('CONDA_SHLVL', '0'), ('TERM_PROGRAM_VERSION', '1.86.2'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('HF_ENDPOINT', 'https://hf-mirror.com'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '2299'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2575'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=9c201294579a02f0d91e19c96959ced7'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/robot/miniforge3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3536086'), ('isaac_sim_package_path', '/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/isaacsim'), ('IM_CONFIG_PHASE', '1'), ('https_proxy', 'http://127.0.0.1:7897/'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'robot'), ('ALL_PROXY', 'socks://127.0.0.1:7897/'), ('ISAAC_ROS2_BRIDGE', '/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/isaacsim/exts/isaacsim.ros2.bridge/humble/lib'), ('http_proxy', 'http://127.0.0.1:7897/'), ('JOURNAL_STREAM', '8:20623'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'robot'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ISAAC_ROS_WS', '/home/robot/workspaces/isaac_ros-dev'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/robot/miniforge3/condabin:/opt/ros/humble/bin:/home/robot/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/robot-System:@/tmp/.ICE-unix/2575,unix/robot-System:/tmp/.ICE-unix/2575'), ('INVOCATION_ID', 'ce336a7dede64e758ab60d6c8dd27d4b'), ('XDG_MENU_PREFIX', 'gnome-'), ('MUJOCO_DIR', '/home/robot/software/mujoco-3.3.7'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/afed831d_b9ff_4db0_9d96_27f680d9fffb'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('MAMBA_ROOT_PREFIX', '/home/robot/miniforge3'), ('DISPLAY', ':1'), ('SYSTEM_LIB_PATH', '/usr/local/lib:/usr/lib:/lib:/usr/lib/x86_64-linux-gnu'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('RMW_IMPLEMENTATION', 'rmw_fastrtps_cpp'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-5ae5784c9c.sock'), ('GNOME_TERMINAL_SERVICE', ':1.13016'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('XML_CATALOG_FILES', 'file:///home/robot/miniforge3/etc/xml/catalog file:///etc/xml/catalog file:///home/robot/miniforge3/etc/xml/catalog file:///etc/xml/catalog'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/robot/miniforge3/bin/python'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', ''), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('_CONDA_EXE', '/home/robot/miniforge3/bin/conda'), ('MAMBA_EXE', '/home/robot/miniforge3/bin/mamba'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/robot/code/ur5_simulation/build/moveit_servo'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/robot/miniforge3/bin/conda'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=9c201294579a02f0d91e19c96959ced7'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7897/'), ('CUDA_LIB_PATH', '/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/nvidia/cu13/lib'), ('CONDA_PREFIX', ''), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.042597] (ur5_description) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.042721] (data_collection) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.043979] (moveit_servo) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.070398] (data_collection) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.070546] (ur5_description) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.072288] (moveit_servo) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.072446] (data_collection) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.073837] (ur5_description) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.075507] (moveit_servo) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.099870] (-) TimerEvent: {}
+[0.108670] (moveit_servo) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.108830] (ur5_description) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.110095] (data_collection) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.112489] (moveit_servo) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.112524] (moveit_servo) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.112582] (moveit_servo) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.113167] (ur5_description) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.113411] (ur5_description) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.113806] (ur5_description) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.113912] (data_collection) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.113946] (moveit_servo) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.114808] (data_collection) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.115084] (data_collection) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.116280] (ur5_description) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.117716] (data_collection) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.157698] (moveit_servo) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.159126] (ur5_description) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.161850] (data_collection) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.161917] (moveit_servo) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.161946] (moveit_servo) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.161967] (moveit_servo) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.162497] (ur5_description) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.162524] (ur5_description) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.162543] (ur5_description) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.162790] (ur5_description) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.163287] (moveit_servo) StdoutLine: {'line': b'-- Found moveit_common: 2.5.9 (/opt/ros/humble/share/moveit_common/cmake)\n'}
+[0.163311] (moveit_servo) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.164986] (data_collection) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.165042] (data_collection) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.165227] (data_collection) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.166338] (data_collection) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.199955] (-) TimerEvent: {}
+[0.237654] (ur5_description) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.240254] (data_collection) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.240466] (moveit_servo) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.270438] (data_collection) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.271606] (ur5_description) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.273035] (moveit_servo) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.284518] (data_collection) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[0.302137] (-) TimerEvent: {}
+[0.321473] (moveit_servo) StderrLine: {'line': b"\x1b[0mmoveit_servo: You did not request a specific build type: Choosing 'Release' for maximum performance\x1b[0m\n"}
+[0.322046] (data_collection) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[0.322111] (data_collection) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[0.322157] (data_collection) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[0.322599] (data_collection) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[0.322666] (ur5_description) StdoutLine: {'line': b'-- Configuring done\n'}
+[0.323057] (moveit_servo) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[0.323109] (data_collection) StdoutLine: {'line': b'-- Configuring done\n'}
+[0.323569] (ur5_description) StdoutLine: {'line': b'-- Generating done\n'}
+[0.324041] (data_collection) StdoutLine: {'line': b'-- Generating done\n'}
+[0.324130] (ur5_description) StdoutLine: {'line': b'-- Build files have been written to: /home/robot/code/ur5_simulation/build/ur5_description\n'}
+[0.324597] (data_collection) StdoutLine: {'line': b'-- Build files have been written to: /home/robot/code/ur5_simulation/build/data_collection\n'}
+[0.326250] (moveit_servo) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[0.327500] (moveit_servo) StdoutLine: {'line': b'-- Found control_msgs: 4.8.0 (/opt/ros/humble/share/control_msgs/cmake)\n'}
+[0.327960] (ur5_description) CommandEnded: {'returncode': 0}
+[0.328854] (ur5_description) JobProgress: {'identifier': 'ur5_description', 'progress': 'build'}
+[0.329381] (ur5_description) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/robot/code/ur5_simulation/build/ur5_description', '--', '-j24', '-l24'], 'cwd': '/home/robot/code/ur5_simulation/build/ur5_description', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('ROS_LIB_PATH', '/opt/ros/humble/lib'), ('CONDA_PROMPT_MODIFIER', ''), ('HTTPS_PROXY', 'http://127.0.0.1:7897/'), ('no_proxy', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'robot'), ('all_proxy', 'socks://127.0.0.1:7897/'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/lib:/usr/local/lib:/usr/lib:/lib:/usr/lib/x86_64-linux-gnu:/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/nvidia/cu13/lib:/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/isaacsim/exts/isaacsim.ros2.bridge/humble/lib'), ('HOME', '/home/robot'), ('CHROME_DESKTOP', 'code-url-handler.desktop'), ('CONDA_SHLVL', '0'), ('TERM_PROGRAM_VERSION', '1.86.2'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('HF_ENDPOINT', 'https://hf-mirror.com'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '2299'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2575'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=9c201294579a02f0d91e19c96959ced7'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/robot/miniforge3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3536086'), ('isaac_sim_package_path', '/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/isaacsim'), ('IM_CONFIG_PHASE', '1'), ('https_proxy', 'http://127.0.0.1:7897/'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'robot'), ('ALL_PROXY', 'socks://127.0.0.1:7897/'), ('ISAAC_ROS2_BRIDGE', '/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/isaacsim/exts/isaacsim.ros2.bridge/humble/lib'), ('http_proxy', 'http://127.0.0.1:7897/'), ('JOURNAL_STREAM', '8:20623'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'robot'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ISAAC_ROS_WS', '/home/robot/workspaces/isaac_ros-dev'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/robot/miniforge3/condabin:/opt/ros/humble/bin:/home/robot/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/robot-System:@/tmp/.ICE-unix/2575,unix/robot-System:/tmp/.ICE-unix/2575'), ('INVOCATION_ID', 'ce336a7dede64e758ab60d6c8dd27d4b'), ('XDG_MENU_PREFIX', 'gnome-'), ('MUJOCO_DIR', '/home/robot/software/mujoco-3.3.7'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/afed831d_b9ff_4db0_9d96_27f680d9fffb'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('MAMBA_ROOT_PREFIX', '/home/robot/miniforge3'), ('DISPLAY', ':1'), ('SYSTEM_LIB_PATH', '/usr/local/lib:/usr/lib:/lib:/usr/lib/x86_64-linux-gnu'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('RMW_IMPLEMENTATION', 'rmw_fastrtps_cpp'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-5ae5784c9c.sock'), ('GNOME_TERMINAL_SERVICE', ':1.13016'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('XML_CATALOG_FILES', 'file:///home/robot/miniforge3/etc/xml/catalog file:///etc/xml/catalog file:///home/robot/miniforge3/etc/xml/catalog file:///etc/xml/catalog'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/robot/miniforge3/bin/python'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', ''), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('_CONDA_EXE', '/home/robot/miniforge3/bin/conda'), ('MAMBA_EXE', '/home/robot/miniforge3/bin/mamba'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/robot/code/ur5_simulation/build/ur5_description'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/robot/miniforge3/bin/conda'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=9c201294579a02f0d91e19c96959ced7'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7897/'), ('CUDA_LIB_PATH', '/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/nvidia/cu13/lib'), ('CONDA_PREFIX', ''), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.330546] (data_collection) CommandEnded: {'returncode': 0}
+[0.331187] (data_collection) JobProgress: {'identifier': 'data_collection', 'progress': 'build'}
+[0.331206] (data_collection) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/robot/code/ur5_simulation/build/data_collection', '--', '-j24', '-l24'], 'cwd': '/home/robot/code/ur5_simulation/build/data_collection', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('ROS_LIB_PATH', '/opt/ros/humble/lib'), ('CONDA_PROMPT_MODIFIER', ''), ('HTTPS_PROXY', 'http://127.0.0.1:7897/'), ('no_proxy', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'robot'), ('all_proxy', 'socks://127.0.0.1:7897/'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/lib:/usr/local/lib:/usr/lib:/lib:/usr/lib/x86_64-linux-gnu:/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/nvidia/cu13/lib:/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/isaacsim/exts/isaacsim.ros2.bridge/humble/lib'), ('HOME', '/home/robot'), ('CHROME_DESKTOP', 'code-url-handler.desktop'), ('CONDA_SHLVL', '0'), ('TERM_PROGRAM_VERSION', '1.86.2'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('HF_ENDPOINT', 'https://hf-mirror.com'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '2299'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2575'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=9c201294579a02f0d91e19c96959ced7'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/robot/miniforge3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3536086'), ('isaac_sim_package_path', '/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/isaacsim'), ('IM_CONFIG_PHASE', '1'), ('https_proxy', 'http://127.0.0.1:7897/'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'robot'), ('ALL_PROXY', 'socks://127.0.0.1:7897/'), ('ISAAC_ROS2_BRIDGE', '/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/isaacsim/exts/isaacsim.ros2.bridge/humble/lib'), ('http_proxy', 'http://127.0.0.1:7897/'), ('JOURNAL_STREAM', '8:20623'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'robot'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ISAAC_ROS_WS', '/home/robot/workspaces/isaac_ros-dev'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/robot/miniforge3/condabin:/opt/ros/humble/bin:/home/robot/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/robot-System:@/tmp/.ICE-unix/2575,unix/robot-System:/tmp/.ICE-unix/2575'), ('INVOCATION_ID', 'ce336a7dede64e758ab60d6c8dd27d4b'), ('XDG_MENU_PREFIX', 'gnome-'), ('MUJOCO_DIR', '/home/robot/software/mujoco-3.3.7'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/afed831d_b9ff_4db0_9d96_27f680d9fffb'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('MAMBA_ROOT_PREFIX', '/home/robot/miniforge3'), ('DISPLAY', ':1'), ('SYSTEM_LIB_PATH', '/usr/local/lib:/usr/lib:/lib:/usr/lib/x86_64-linux-gnu'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('RMW_IMPLEMENTATION', 'rmw_fastrtps_cpp'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-5ae5784c9c.sock'), ('GNOME_TERMINAL_SERVICE', ':1.13016'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('XML_CATALOG_FILES', 'file:///home/robot/miniforge3/etc/xml/catalog file:///etc/xml/catalog file:///home/robot/miniforge3/etc/xml/catalog file:///etc/xml/catalog'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/robot/miniforge3/bin/python'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', ''), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('_CONDA_EXE', '/home/robot/miniforge3/bin/conda'), ('MAMBA_EXE', '/home/robot/miniforge3/bin/mamba'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/robot/code/ur5_simulation/build/data_collection'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/robot/miniforge3/bin/conda'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=9c201294579a02f0d91e19c96959ced7'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7897/'), ('CUDA_LIB_PATH', '/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/nvidia/cu13/lib'), ('CONDA_PREFIX', ''), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.346319] (moveit_servo) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.350382] (ur5_description) CommandEnded: {'returncode': 0}
+[0.350650] (ur5_description) JobProgress: {'identifier': 'ur5_description', 'progress': 'install'}
+[0.350663] (moveit_servo) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.352585] (moveit_servo) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.353835] (ur5_description) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/robot/code/ur5_simulation/build/ur5_description'], 'cwd': '/home/robot/code/ur5_simulation/build/ur5_description', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('ROS_LIB_PATH', '/opt/ros/humble/lib'), ('CONDA_PROMPT_MODIFIER', ''), ('HTTPS_PROXY', 'http://127.0.0.1:7897/'), ('no_proxy', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'robot'), ('all_proxy', 'socks://127.0.0.1:7897/'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/lib:/usr/local/lib:/usr/lib:/lib:/usr/lib/x86_64-linux-gnu:/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/nvidia/cu13/lib:/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/isaacsim/exts/isaacsim.ros2.bridge/humble/lib'), ('HOME', '/home/robot'), ('CHROME_DESKTOP', 'code-url-handler.desktop'), ('CONDA_SHLVL', '0'), ('TERM_PROGRAM_VERSION', '1.86.2'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('HF_ENDPOINT', 'https://hf-mirror.com'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '2299'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2575'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=9c201294579a02f0d91e19c96959ced7'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/robot/miniforge3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3536086'), ('isaac_sim_package_path', '/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/isaacsim'), ('IM_CONFIG_PHASE', '1'), ('https_proxy', 'http://127.0.0.1:7897/'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'robot'), ('ALL_PROXY', 'socks://127.0.0.1:7897/'), ('ISAAC_ROS2_BRIDGE', '/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/isaacsim/exts/isaacsim.ros2.bridge/humble/lib'), ('http_proxy', 'http://127.0.0.1:7897/'), ('JOURNAL_STREAM', '8:20623'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'robot'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ISAAC_ROS_WS', '/home/robot/workspaces/isaac_ros-dev'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/robot/miniforge3/condabin:/opt/ros/humble/bin:/home/robot/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/robot-System:@/tmp/.ICE-unix/2575,unix/robot-System:/tmp/.ICE-unix/2575'), ('INVOCATION_ID', 'ce336a7dede64e758ab60d6c8dd27d4b'), ('XDG_MENU_PREFIX', 'gnome-'), ('MUJOCO_DIR', '/home/robot/software/mujoco-3.3.7'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/afed831d_b9ff_4db0_9d96_27f680d9fffb'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('MAMBA_ROOT_PREFIX', '/home/robot/miniforge3'), ('DISPLAY', ':1'), ('SYSTEM_LIB_PATH', '/usr/local/lib:/usr/lib:/lib:/usr/lib/x86_64-linux-gnu'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('RMW_IMPLEMENTATION', 'rmw_fastrtps_cpp'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-5ae5784c9c.sock'), ('GNOME_TERMINAL_SERVICE', ':1.13016'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('XML_CATALOG_FILES', 'file:///home/robot/miniforge3/etc/xml/catalog file:///etc/xml/catalog file:///home/robot/miniforge3/etc/xml/catalog file:///etc/xml/catalog'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/robot/miniforge3/bin/python'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', ''), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('_CONDA_EXE', '/home/robot/miniforge3/bin/conda'), ('MAMBA_EXE', '/home/robot/miniforge3/bin/mamba'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/robot/code/ur5_simulation/build/ur5_description'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/robot/miniforge3/bin/conda'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=9c201294579a02f0d91e19c96959ced7'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7897/'), ('CUDA_LIB_PATH', '/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/nvidia/cu13/lib'), ('CONDA_PREFIX', ''), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.354805] (data_collection) CommandEnded: {'returncode': 0}
+[0.355046] (data_collection) JobProgress: {'identifier': 'data_collection', 'progress': 'install'}
+[0.355164] (data_collection) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/robot/code/ur5_simulation/build/data_collection'], 'cwd': '/home/robot/code/ur5_simulation/build/data_collection', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('ROS_LIB_PATH', '/opt/ros/humble/lib'), ('CONDA_PROMPT_MODIFIER', ''), ('HTTPS_PROXY', 'http://127.0.0.1:7897/'), ('no_proxy', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'robot'), ('all_proxy', 'socks://127.0.0.1:7897/'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/lib:/usr/local/lib:/usr/lib:/lib:/usr/lib/x86_64-linux-gnu:/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/nvidia/cu13/lib:/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/isaacsim/exts/isaacsim.ros2.bridge/humble/lib'), ('HOME', '/home/robot'), ('CHROME_DESKTOP', 'code-url-handler.desktop'), ('CONDA_SHLVL', '0'), ('TERM_PROGRAM_VERSION', '1.86.2'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('HF_ENDPOINT', 'https://hf-mirror.com'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '2299'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2575'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=9c201294579a02f0d91e19c96959ced7'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/robot/miniforge3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3536086'), ('isaac_sim_package_path', '/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/isaacsim'), ('IM_CONFIG_PHASE', '1'), ('https_proxy', 'http://127.0.0.1:7897/'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'robot'), ('ALL_PROXY', 'socks://127.0.0.1:7897/'), ('ISAAC_ROS2_BRIDGE', '/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/isaacsim/exts/isaacsim.ros2.bridge/humble/lib'), ('http_proxy', 'http://127.0.0.1:7897/'), ('JOURNAL_STREAM', '8:20623'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'robot'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ISAAC_ROS_WS', '/home/robot/workspaces/isaac_ros-dev'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/robot/miniforge3/condabin:/opt/ros/humble/bin:/home/robot/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/robot-System:@/tmp/.ICE-unix/2575,unix/robot-System:/tmp/.ICE-unix/2575'), ('INVOCATION_ID', 'ce336a7dede64e758ab60d6c8dd27d4b'), ('XDG_MENU_PREFIX', 'gnome-'), ('MUJOCO_DIR', '/home/robot/software/mujoco-3.3.7'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/afed831d_b9ff_4db0_9d96_27f680d9fffb'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('MAMBA_ROOT_PREFIX', '/home/robot/miniforge3'), ('DISPLAY', ':1'), ('SYSTEM_LIB_PATH', '/usr/local/lib:/usr/lib:/lib:/usr/lib/x86_64-linux-gnu'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('RMW_IMPLEMENTATION', 'rmw_fastrtps_cpp'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-5ae5784c9c.sock'), ('GNOME_TERMINAL_SERVICE', ':1.13016'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('XML_CATALOG_FILES', 'file:///home/robot/miniforge3/etc/xml/catalog file:///etc/xml/catalog file:///home/robot/miniforge3/etc/xml/catalog file:///etc/xml/catalog'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/robot/miniforge3/bin/python'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', ''), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('_CONDA_EXE', '/home/robot/miniforge3/bin/conda'), ('MAMBA_EXE', '/home/robot/miniforge3/bin/mamba'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/robot/code/ur5_simulation/build/data_collection'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/robot/miniforge3/bin/conda'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=9c201294579a02f0d91e19c96959ced7'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7897/'), ('CUDA_LIB_PATH', '/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/nvidia/cu13/lib'), ('CONDA_PREFIX', ''), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.357263] (ur5_description) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.357790] (ur5_description) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[0.357923] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ament_index/resource_index/package_run_dependencies/ur5_description\n'}
+[0.358656] (moveit_servo) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.361768] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ament_index/resource_index/parent_prefix_path/ur5_description\n'}
+[0.365400] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ur5_description/environment/ament_prefix_path.sh\n'}
+[0.365608] (data_collection) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.365639] (data_collection) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[0.365661] (data_collection) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/data_collection/share/data_collection//scripts/data_collection.py\n'}
+[0.365801] (data_collection) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/data_collection/share/data_collection//scripts/my_pusht/data/chunk_000/episode_000000.parquet\n'}
+[0.365925] (moveit_servo) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.366878] (data_collection) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/data_collection/share/data_collection//scripts/my_pusht/data/chunk_000/episode_000001.parquet\n'}
+[0.369288] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ur5_description/environment/ament_prefix_path.dsv\n'}
+[0.370856] (data_collection) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/data_collection/share/data_collection//scripts/my_pusht/videos/chunk_000/observation.images.state/episode_000000.mp4\n'}
+[0.373264] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ur5_description/environment/path.sh\n'}
+[0.375253] (data_collection) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/data_collection/share/data_collection//scripts/my_pusht/videos/chunk_000/observation.images.state/episode_000001.mp4\n'}
+[0.379080] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ur5_description/environment/path.dsv\n'}
+[0.379286] (data_collection) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/data_collection/share/data_collection//scripts/my_pusht/videos/chunk_000/observation.images.top/episode_000000.mp4\n'}
+[0.382626] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ur5_description/local_setup.bash\n'}
+[0.383969] (data_collection) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/data_collection/share/data_collection//scripts/my_pusht/videos/chunk_000/observation.images.top/episode_000001.mp4\n'}
+[0.386968] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ur5_description/local_setup.sh\n'}
+[0.388111] (data_collection) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/data_collection/share/data_collection//scripts/my_pusht/videos/chunk_000/observation.images.wrist/episode_000000.mp4\n'}
+[0.393278] (data_collection) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/data_collection/share/data_collection//scripts/my_pusht/videos/chunk_000/observation.images.wrist/episode_000001.mp4\n'}
+[0.396285] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ur5_description/local_setup.zsh\n'}
+[0.397870] (data_collection) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/data_collection/lib/data_collection/data_collection.py\n'}
+[0.398617] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ur5_description/local_setup.dsv\n'}
+[0.402206] (-) TimerEvent: {}
+[0.403303] (data_collection) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/data_collection/share/ament_index/resource_index/package_run_dependencies/data_collection\n'}
+[0.404813] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ur5_description/package.dsv\n'}
+[0.407103] (data_collection) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/data_collection/share/ament_index/resource_index/parent_prefix_path/data_collection\n'}
+[0.408559] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ament_index/resource_index/packages/ur5_description\n'}
+[0.411003] (data_collection) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/data_collection/share/data_collection/environment/ament_prefix_path.sh\n'}
+[0.412854] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ur5_description/cmake/ur5_descriptionConfig.cmake\n'}
+[0.414951] (data_collection) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/data_collection/share/data_collection/environment/ament_prefix_path.dsv\n'}
+[0.418862] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ur5_description/cmake/ur5_descriptionConfig-version.cmake\n'}
+[0.419314] (data_collection) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/data_collection/share/data_collection/environment/path.sh\n'}
+[0.420800] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ur5_description/package.xml\n'}
+[0.421509] (moveit_servo) StdoutLine: {'line': b'-- Found control_toolbox: 3.6.2 (/opt/ros/humble/share/control_toolbox/cmake)\n'}
+[0.425185] (data_collection) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/data_collection/share/data_collection/environment/path.dsv\n'}
+[0.426569] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ur5_description/meshes/collision/base.stl\n'}
+[0.430893] (data_collection) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/data_collection/share/data_collection/local_setup.bash\n'}
+[0.433977] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ur5_description/meshes/collision/forearm.stl\n'}
+[0.437869] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ur5_description/meshes/collision/shoulder.stl\n'}
+[0.437952] (data_collection) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/data_collection/share/data_collection/local_setup.sh\n'}
+[0.441677] (data_collection) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/data_collection/share/data_collection/local_setup.zsh\n'}
+[0.441822] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ur5_description/meshes/collision/tool.stl\n'}
+[0.442409] (moveit_servo) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.443940] (moveit_servo) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.446059] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ur5_description/meshes/collision/tool_old.stl\n'}
+[0.446554] (data_collection) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/data_collection/share/data_collection/local_setup.dsv\n'}
+[0.450780] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ur5_description/meshes/collision/upperarm.stl\n'}
+[0.451761] (data_collection) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/data_collection/share/data_collection/package.dsv\n'}
+[0.455618] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ur5_description/meshes/collision/ur5_stand.stl\n'}
+[0.457170] (data_collection) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/data_collection/share/ament_index/resource_index/packages/data_collection\n'}
+[0.459976] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ur5_description/meshes/collision/wrist1.stl\n'}
+[0.460983] (data_collection) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/data_collection/share/data_collection/cmake/data_collectionConfig.cmake\n'}
+[0.463526] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ur5_description/meshes/collision/wrist2.stl\n'}
+[0.464419] (data_collection) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/data_collection/share/data_collection/cmake/data_collectionConfig-version.cmake\n'}
+[0.467310] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ur5_description/meshes/collision/wrist3.stl\n'}
+[0.468674] (data_collection) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/data_collection/share/data_collection/package.xml\n'}
+[0.471173] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ur5_description/meshes/visual/base.dae\n'}
+[0.474580] (data_collection) CommandEnded: {'returncode': 0}
+[0.475534] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ur5_description/meshes/visual/forearm.dae\n'}
+[0.481352] (data_collection) JobEnded: {'identifier': 'data_collection', 'rc': 0}
+[0.482301] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ur5_description/meshes/visual/shoulder.dae\n'}
+[0.484390] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ur5_description/meshes/visual/tool.dae\n'}
+[0.487245] (moveit_servo) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[0.489666] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ur5_description/meshes/visual/tool_old.dae\n'}
+[0.494219] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ur5_description/meshes/visual/upperarm.dae\n'}
+[0.498813] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ur5_description/meshes/visual/ur5_stand.dae\n'}
+[0.503063] (-) TimerEvent: {}
+[0.504107] (moveit_servo) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[0.504854] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ur5_description/meshes/visual/wrist1.dae\n'}
+[0.509516] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ur5_description/meshes/visual/wrist2.dae\n'}
+[0.517497] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ur5_description/meshes/visual/wrist3.dae\n'}
+[0.520780] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ur5_description/urdf/ur5.urdf\n'}
+[0.527054] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ur5_description/urdf/ur5/configuration/ur5_base.usd\n'}
+[0.532599] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ur5_description/urdf/ur5/configuration/ur5_physics.usd\n'}
+[0.533141] (moveit_servo) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.537837] (moveit_servo) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[0.538057] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ur5_description/urdf/ur5/configuration/ur5_sensor.usd\n'}
+[0.543057] (ur5_description) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_description/share/ur5_description/urdf/ur5/ur5.usd\n'}
+[0.549853] (ur5_description) CommandEnded: {'returncode': 0}
+[0.556017] (ur5_description) JobEnded: {'identifier': 'ur5_description', 'rc': 0}
+[0.556470] (ur5_moveit_config) JobStarted: {'identifier': 'ur5_moveit_config'}
+[0.559509] (ur5_moveit_config) JobProgress: {'identifier': 'ur5_moveit_config', 'progress': 'cmake'}
+[0.560102] (ur5_moveit_config) Command: {'cmd': ['/usr/bin/cmake', '/home/robot/code/ur5_simulation/ur5_simulation/src/ur5_moveit_config', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/robot/code/ur5_simulation/install/ur5_moveit_config'], 'cwd': '/home/robot/code/ur5_simulation/build/ur5_moveit_config', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('ROS_LIB_PATH', '/opt/ros/humble/lib'), ('CONDA_PROMPT_MODIFIER', ''), ('HTTPS_PROXY', 'http://127.0.0.1:7897/'), ('no_proxy', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'robot'), ('all_proxy', 'socks://127.0.0.1:7897/'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/lib:/usr/local/lib:/usr/lib:/lib:/usr/lib/x86_64-linux-gnu:/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/nvidia/cu13/lib:/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/isaacsim/exts/isaacsim.ros2.bridge/humble/lib'), ('HOME', '/home/robot'), ('CHROME_DESKTOP', 'code-url-handler.desktop'), ('CONDA_SHLVL', '0'), ('TERM_PROGRAM_VERSION', '1.86.2'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('HF_ENDPOINT', 'https://hf-mirror.com'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '2299'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2575'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=9c201294579a02f0d91e19c96959ced7'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/robot/miniforge3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3536086'), ('isaac_sim_package_path', '/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/isaacsim'), ('IM_CONFIG_PHASE', '1'), ('https_proxy', 'http://127.0.0.1:7897/'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'robot'), ('ALL_PROXY', 'socks://127.0.0.1:7897/'), ('ISAAC_ROS2_BRIDGE', '/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/isaacsim/exts/isaacsim.ros2.bridge/humble/lib'), ('http_proxy', 'http://127.0.0.1:7897/'), ('JOURNAL_STREAM', '8:20623'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'robot'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ISAAC_ROS_WS', '/home/robot/workspaces/isaac_ros-dev'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/robot/miniforge3/condabin:/opt/ros/humble/bin:/home/robot/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/robot-System:@/tmp/.ICE-unix/2575,unix/robot-System:/tmp/.ICE-unix/2575'), ('INVOCATION_ID', 'ce336a7dede64e758ab60d6c8dd27d4b'), ('XDG_MENU_PREFIX', 'gnome-'), ('MUJOCO_DIR', '/home/robot/software/mujoco-3.3.7'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/afed831d_b9ff_4db0_9d96_27f680d9fffb'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('MAMBA_ROOT_PREFIX', '/home/robot/miniforge3'), ('DISPLAY', ':1'), ('SYSTEM_LIB_PATH', '/usr/local/lib:/usr/lib:/lib:/usr/lib/x86_64-linux-gnu'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('RMW_IMPLEMENTATION', 'rmw_fastrtps_cpp'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-5ae5784c9c.sock'), ('GNOME_TERMINAL_SERVICE', ':1.13016'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('XML_CATALOG_FILES', 'file:///home/robot/miniforge3/etc/xml/catalog file:///etc/xml/catalog file:///home/robot/miniforge3/etc/xml/catalog file:///etc/xml/catalog'), ('AMENT_PREFIX_PATH', '/home/robot/code/ur5_simulation/install/ur5_description:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/robot/miniforge3/bin/python'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', ''), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('_CONDA_EXE', '/home/robot/miniforge3/bin/conda'), ('MAMBA_EXE', '/home/robot/miniforge3/bin/mamba'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/robot/code/ur5_simulation/build/ur5_moveit_config'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/robot/miniforge3/bin/conda'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=9c201294579a02f0d91e19c96959ced7'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7897/'), ('CUDA_LIB_PATH', '/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/nvidia/cu13/lib'), ('CONDA_PREFIX', ''), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/robot/code/ur5_simulation/install/ur5_description:/opt/ros/humble')]), 'shell': False}
+[0.589373] (ur5_moveit_config) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.593219] (moveit_servo) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[0.593305] (moveit_servo) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[0.603152] (-) TimerEvent: {}
+[0.618545] (ur5_moveit_config) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.622881] (ur5_moveit_config) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.644871] (moveit_servo) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[0.646164] (moveit_servo) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[0.661714] (ur5_moveit_config) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.665732] (ur5_moveit_config) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.665892] (ur5_moveit_config) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.666164] (ur5_moveit_config) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.668853] (ur5_moveit_config) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.703474] (-) TimerEvent: {}
+[0.708567] (moveit_servo) StdoutLine: {'line': b'-- Found moveit_core: 2.5.9 (/opt/ros/humble/share/moveit_core/cmake)\n'}
+[0.712738] (ur5_moveit_config) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.716979] (ur5_moveit_config) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.717069] (ur5_moveit_config) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.717096] (ur5_moveit_config) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.718258] (ur5_moveit_config) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.723398] (moveit_servo) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread \n'}
+[0.741273] (moveit_servo) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: filesystem \n'}
+[0.785261] (moveit_servo) StdoutLine: {'line': b'-- library: /usr/lib/x86_64-linux-gnu/libcurl.so\n'}
+[0.794744] (ur5_moveit_config) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.803545] (-) TimerEvent: {}
+[0.810897] (moveit_servo) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[0.826368] (ur5_moveit_config) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.871793] (ur5_moveit_config) StdoutLine: {'line': b'-- Configuring done\n'}
+[0.872736] (ur5_moveit_config) StdoutLine: {'line': b'-- Generating done\n'}
+[0.873349] (ur5_moveit_config) StdoutLine: {'line': b'-- Build files have been written to: /home/robot/code/ur5_simulation/build/ur5_moveit_config\n'}
+[0.876478] (ur5_moveit_config) CommandEnded: {'returncode': 0}
+[0.876748] (ur5_moveit_config) JobProgress: {'identifier': 'ur5_moveit_config', 'progress': 'build'}
+[0.876843] (ur5_moveit_config) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/robot/code/ur5_simulation/build/ur5_moveit_config', '--', '-j24', '-l24'], 'cwd': '/home/robot/code/ur5_simulation/build/ur5_moveit_config', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('ROS_LIB_PATH', '/opt/ros/humble/lib'), ('CONDA_PROMPT_MODIFIER', ''), ('HTTPS_PROXY', 'http://127.0.0.1:7897/'), ('no_proxy', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'robot'), ('all_proxy', 'socks://127.0.0.1:7897/'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/lib:/usr/local/lib:/usr/lib:/lib:/usr/lib/x86_64-linux-gnu:/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/nvidia/cu13/lib:/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/isaacsim/exts/isaacsim.ros2.bridge/humble/lib'), ('HOME', '/home/robot'), ('CHROME_DESKTOP', 'code-url-handler.desktop'), ('CONDA_SHLVL', '0'), ('TERM_PROGRAM_VERSION', '1.86.2'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('HF_ENDPOINT', 'https://hf-mirror.com'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '2299'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2575'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=9c201294579a02f0d91e19c96959ced7'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/robot/miniforge3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3536086'), ('isaac_sim_package_path', '/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/isaacsim'), ('IM_CONFIG_PHASE', '1'), ('https_proxy', 'http://127.0.0.1:7897/'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'robot'), ('ALL_PROXY', 'socks://127.0.0.1:7897/'), ('ISAAC_ROS2_BRIDGE', '/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/isaacsim/exts/isaacsim.ros2.bridge/humble/lib'), ('http_proxy', 'http://127.0.0.1:7897/'), ('JOURNAL_STREAM', '8:20623'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'robot'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ISAAC_ROS_WS', '/home/robot/workspaces/isaac_ros-dev'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/robot/miniforge3/condabin:/opt/ros/humble/bin:/home/robot/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/robot-System:@/tmp/.ICE-unix/2575,unix/robot-System:/tmp/.ICE-unix/2575'), ('INVOCATION_ID', 'ce336a7dede64e758ab60d6c8dd27d4b'), ('XDG_MENU_PREFIX', 'gnome-'), ('MUJOCO_DIR', '/home/robot/software/mujoco-3.3.7'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/afed831d_b9ff_4db0_9d96_27f680d9fffb'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('MAMBA_ROOT_PREFIX', '/home/robot/miniforge3'), ('DISPLAY', ':1'), ('SYSTEM_LIB_PATH', '/usr/local/lib:/usr/lib:/lib:/usr/lib/x86_64-linux-gnu'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('RMW_IMPLEMENTATION', 'rmw_fastrtps_cpp'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-5ae5784c9c.sock'), ('GNOME_TERMINAL_SERVICE', ':1.13016'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('XML_CATALOG_FILES', 'file:///home/robot/miniforge3/etc/xml/catalog file:///etc/xml/catalog file:///home/robot/miniforge3/etc/xml/catalog file:///etc/xml/catalog'), ('AMENT_PREFIX_PATH', '/home/robot/code/ur5_simulation/install/ur5_description:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/robot/miniforge3/bin/python'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', ''), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('_CONDA_EXE', '/home/robot/miniforge3/bin/conda'), ('MAMBA_EXE', '/home/robot/miniforge3/bin/mamba'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/robot/code/ur5_simulation/build/ur5_moveit_config'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/robot/miniforge3/bin/conda'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=9c201294579a02f0d91e19c96959ced7'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7897/'), ('CUDA_LIB_PATH', '/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/nvidia/cu13/lib'), ('CONDA_PREFIX', ''), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/robot/code/ur5_simulation/install/ur5_description:/opt/ros/humble')]), 'shell': False}
+[0.877801] (moveit_servo) StdoutLine: {'line': b'-- Found moveit_ros_planning: 2.5.9 (/opt/ros/humble/share/moveit_ros_planning/cmake)\n'}
+[0.880412] (moveit_servo) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread chrono \n'}
+[0.891242] (moveit_servo) StdoutLine: {'line': b'-- Found std_srvs: 4.9.0 (/opt/ros/humble/share/std_srvs/cmake)\n'}
+[0.900483] (ur5_moveit_config) CommandEnded: {'returncode': 0}
+[0.901667] (ur5_moveit_config) JobProgress: {'identifier': 'ur5_moveit_config', 'progress': 'install'}
+[0.901682] (ur5_moveit_config) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/robot/code/ur5_simulation/build/ur5_moveit_config'], 'cwd': '/home/robot/code/ur5_simulation/build/ur5_moveit_config', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('ROS_LIB_PATH', '/opt/ros/humble/lib'), ('CONDA_PROMPT_MODIFIER', ''), ('HTTPS_PROXY', 'http://127.0.0.1:7897/'), ('no_proxy', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'robot'), ('all_proxy', 'socks://127.0.0.1:7897/'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/lib:/usr/local/lib:/usr/lib:/lib:/usr/lib/x86_64-linux-gnu:/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/nvidia/cu13/lib:/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/isaacsim/exts/isaacsim.ros2.bridge/humble/lib'), ('HOME', '/home/robot'), ('CHROME_DESKTOP', 'code-url-handler.desktop'), ('CONDA_SHLVL', '0'), ('TERM_PROGRAM_VERSION', '1.86.2'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('HF_ENDPOINT', 'https://hf-mirror.com'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '2299'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2575'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=9c201294579a02f0d91e19c96959ced7'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/robot/miniforge3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3536086'), ('isaac_sim_package_path', '/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/isaacsim'), ('IM_CONFIG_PHASE', '1'), ('https_proxy', 'http://127.0.0.1:7897/'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'robot'), ('ALL_PROXY', 'socks://127.0.0.1:7897/'), ('ISAAC_ROS2_BRIDGE', '/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/isaacsim/exts/isaacsim.ros2.bridge/humble/lib'), ('http_proxy', 'http://127.0.0.1:7897/'), ('JOURNAL_STREAM', '8:20623'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'robot'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ISAAC_ROS_WS', '/home/robot/workspaces/isaac_ros-dev'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/robot/miniforge3/condabin:/opt/ros/humble/bin:/home/robot/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/robot-System:@/tmp/.ICE-unix/2575,unix/robot-System:/tmp/.ICE-unix/2575'), ('INVOCATION_ID', 'ce336a7dede64e758ab60d6c8dd27d4b'), ('XDG_MENU_PREFIX', 'gnome-'), ('MUJOCO_DIR', '/home/robot/software/mujoco-3.3.7'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/afed831d_b9ff_4db0_9d96_27f680d9fffb'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('MAMBA_ROOT_PREFIX', '/home/robot/miniforge3'), ('DISPLAY', ':1'), ('SYSTEM_LIB_PATH', '/usr/local/lib:/usr/lib:/lib:/usr/lib/x86_64-linux-gnu'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('RMW_IMPLEMENTATION', 'rmw_fastrtps_cpp'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-5ae5784c9c.sock'), ('GNOME_TERMINAL_SERVICE', ':1.13016'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('XML_CATALOG_FILES', 'file:///home/robot/miniforge3/etc/xml/catalog file:///etc/xml/catalog file:///home/robot/miniforge3/etc/xml/catalog file:///etc/xml/catalog'), ('AMENT_PREFIX_PATH', '/home/robot/code/ur5_simulation/install/ur5_description:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/robot/miniforge3/bin/python'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', ''), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('_CONDA_EXE', '/home/robot/miniforge3/bin/conda'), ('MAMBA_EXE', '/home/robot/miniforge3/bin/mamba'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/robot/code/ur5_simulation/build/ur5_moveit_config'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/robot/miniforge3/bin/conda'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=9c201294579a02f0d91e19c96959ced7'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7897/'), ('CUDA_LIB_PATH', '/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/nvidia/cu13/lib'), ('CONDA_PREFIX', ''), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/robot/code/ur5_simulation/install/ur5_description:/opt/ros/humble')]), 'shell': False}
+[0.903609] (-) TimerEvent: {}
+[0.904393] (ur5_moveit_config) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.905556] (ur5_moveit_config) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[0.905715] (ur5_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_moveit_config/share/ament_index/resource_index/package_run_dependencies/ur5_moveit_config\n'}
+[0.912152] (ur5_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_moveit_config/share/ament_index/resource_index/parent_prefix_path/ur5_moveit_config\n'}
+[0.915659] (moveit_servo) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[0.923056] (moveit_servo) StdoutLine: {'line': b'-- Found ament_cmake_gtest: 1.3.12 (/opt/ros/humble/share/ament_cmake_gtest/cmake)\n'}
+[0.923093] (moveit_servo) StdoutLine: {'line': b'-- Found ros_testing: 0.4.0 (/opt/ros/humble/share/ros_testing/cmake)\n'}
+[0.923116] (moveit_servo) StdoutLine: {'line': b'-- Found launch_testing_ament_cmake: 1.0.11 (/opt/ros/humble/share/launch_testing_ament_cmake/cmake)\n'}
+[0.923143] (moveit_servo) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[0.925551] (ur5_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_moveit_config/share/ur5_moveit_config/environment/ament_prefix_path.sh\n'}
+[0.930629] (ur5_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_moveit_config/share/ur5_moveit_config/environment/ament_prefix_path.dsv\n'}
+[0.930857] (moveit_servo) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[0.933179] (moveit_servo) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[0.934492] (moveit_servo) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[0.934520] (moveit_servo) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[0.934542] (moveit_servo) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[0.937891] (ur5_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_moveit_config/share/ur5_moveit_config/environment/path.sh\n'}
+[0.946358] (ur5_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_moveit_config/share/ur5_moveit_config/environment/path.dsv\n'}
+[0.949466] (moveit_servo) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[0.952442] (moveit_servo) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: filesystem \n'}
+[0.987730] (moveit_servo) StdoutLine: {'line': b"-- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built\n"}
+[0.989384] (ur5_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_moveit_config/share/ur5_moveit_config/local_setup.bash\n'}
+[1.002109] (moveit_servo) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[1.002319] (ur5_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_moveit_config/share/ur5_moveit_config/local_setup.sh\n'}
+[1.002913] (moveit_servo) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/robot/code/ur5_simulation/ur5_simulation/src/moveit_servo/include\n'}
+[1.002944] (moveit_servo) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[1.003527] (moveit_servo) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.003555] (moveit_servo) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[1.003668] (moveit_servo) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.003688] (-) TimerEvent: {}
+[1.004277] (moveit_servo) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.004682] (ur5_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_moveit_config/share/ur5_moveit_config/local_setup.zsh\n'}
+[1.008719] (ur5_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_moveit_config/share/ur5_moveit_config/local_setup.dsv\n'}
+[1.014714] (ur5_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_moveit_config/share/ur5_moveit_config/package.dsv\n'}
+[1.023780] (ur5_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_moveit_config/share/ament_index/resource_index/packages/ur5_moveit_config\n'}
+[1.029116] (ur5_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_moveit_config/share/ur5_moveit_config/cmake/ur5_moveit_configConfig.cmake\n'}
+[1.033827] (ur5_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_moveit_config/share/ur5_moveit_config/cmake/ur5_moveit_configConfig-version.cmake\n'}
+[1.039402] (ur5_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_moveit_config/share/ur5_moveit_config/package.xml\n'}
+[1.044587] (ur5_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_moveit_config/share/ur5_moveit_config/launch/arm_diffusion_control.launch.py\n'}
+[1.050954] (ur5_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_moveit_config/share/ur5_moveit_config/launch/arm_joy_control.launch.py\n'}
+[1.056078] (ur5_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_moveit_config/share/ur5_moveit_config/launch/demo.launch.py\n'}
+[1.060868] (ur5_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_moveit_config/share/ur5_moveit_config/launch/move_group.launch.py\n'}
+[1.065036] (ur5_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_moveit_config/share/ur5_moveit_config/launch/moveit_rviz.launch.py\n'}
+[1.066614] (moveit_servo) StdoutLine: {'line': b'-- Generating done\n'}
+[1.069329] (ur5_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_moveit_config/share/ur5_moveit_config/launch/rsp.launch.py\n'}
+[1.073243] (ur5_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_moveit_config/share/ur5_moveit_config/launch/setup_assistant.launch.py\n'}
+[1.078091] (ur5_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_moveit_config/share/ur5_moveit_config/launch/spawn_controllers.launch.py\n'}
+[1.082609] (ur5_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_moveit_config/share/ur5_moveit_config/launch/static_virtual_joint_tfs.launch.py\n'}
+[1.087150] (ur5_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_moveit_config/share/ur5_moveit_config/launch/warehouse_db.launch.py\n'}
+[1.087422] (moveit_servo) StdoutLine: {'line': b'-- Build files have been written to: /home/robot/code/ur5_simulation/build/moveit_servo\n'}
+[1.091717] (ur5_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_moveit_config/share/ur5_moveit_config/config/arm_joy_control_rviz_config.rviz\n'}
+[1.096438] (ur5_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_moveit_config/share/ur5_moveit_config/config/initial_positions.yaml\n'}
+[1.099993] (moveit_servo) CommandEnded: {'returncode': 0}
+[1.100192] (moveit_servo) JobProgress: {'identifier': 'moveit_servo', 'progress': 'build'}
+[1.100206] (moveit_servo) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/robot/code/ur5_simulation/build/moveit_servo', '--', '-j24', '-l24'], 'cwd': '/home/robot/code/ur5_simulation/build/moveit_servo', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('ROS_LIB_PATH', '/opt/ros/humble/lib'), ('CONDA_PROMPT_MODIFIER', ''), ('HTTPS_PROXY', 'http://127.0.0.1:7897/'), ('no_proxy', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'robot'), ('all_proxy', 'socks://127.0.0.1:7897/'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/lib:/usr/local/lib:/usr/lib:/lib:/usr/lib/x86_64-linux-gnu:/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/nvidia/cu13/lib:/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/isaacsim/exts/isaacsim.ros2.bridge/humble/lib'), ('HOME', '/home/robot'), ('CHROME_DESKTOP', 'code-url-handler.desktop'), ('CONDA_SHLVL', '0'), ('TERM_PROGRAM_VERSION', '1.86.2'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('HF_ENDPOINT', 'https://hf-mirror.com'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '2299'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2575'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=9c201294579a02f0d91e19c96959ced7'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/robot/miniforge3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3536086'), ('isaac_sim_package_path', '/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/isaacsim'), ('IM_CONFIG_PHASE', '1'), ('https_proxy', 'http://127.0.0.1:7897/'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'robot'), ('ALL_PROXY', 'socks://127.0.0.1:7897/'), ('ISAAC_ROS2_BRIDGE', '/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/isaacsim/exts/isaacsim.ros2.bridge/humble/lib'), ('http_proxy', 'http://127.0.0.1:7897/'), ('JOURNAL_STREAM', '8:20623'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'robot'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ISAAC_ROS_WS', '/home/robot/workspaces/isaac_ros-dev'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/robot/miniforge3/condabin:/opt/ros/humble/bin:/home/robot/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/robot-System:@/tmp/.ICE-unix/2575,unix/robot-System:/tmp/.ICE-unix/2575'), ('INVOCATION_ID', 'ce336a7dede64e758ab60d6c8dd27d4b'), ('XDG_MENU_PREFIX', 'gnome-'), ('MUJOCO_DIR', '/home/robot/software/mujoco-3.3.7'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/afed831d_b9ff_4db0_9d96_27f680d9fffb'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('MAMBA_ROOT_PREFIX', '/home/robot/miniforge3'), ('DISPLAY', ':1'), ('SYSTEM_LIB_PATH', '/usr/local/lib:/usr/lib:/lib:/usr/lib/x86_64-linux-gnu'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('RMW_IMPLEMENTATION', 'rmw_fastrtps_cpp'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-5ae5784c9c.sock'), ('GNOME_TERMINAL_SERVICE', ':1.13016'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('XML_CATALOG_FILES', 'file:///home/robot/miniforge3/etc/xml/catalog file:///etc/xml/catalog file:///home/robot/miniforge3/etc/xml/catalog file:///etc/xml/catalog'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/robot/miniforge3/bin/python'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', ''), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('_CONDA_EXE', '/home/robot/miniforge3/bin/conda'), ('MAMBA_EXE', '/home/robot/miniforge3/bin/mamba'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/robot/code/ur5_simulation/build/moveit_servo'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/robot/miniforge3/bin/conda'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=9c201294579a02f0d91e19c96959ced7'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7897/'), ('CUDA_LIB_PATH', '/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/nvidia/cu13/lib'), ('CONDA_PREFIX', ''), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[1.105508] (ur5_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_moveit_config/share/ur5_moveit_config/config/joint_limits.yaml\n'}
+[1.105559] (-) TimerEvent: {}
+[1.105820] (ur5_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_moveit_config/share/ur5_moveit_config/config/kinematics.yaml\n'}
+[1.109835] (ur5_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_moveit_config/share/ur5_moveit_config/config/moveit.rviz\n'}
+[1.114725] (ur5_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_moveit_config/share/ur5_moveit_config/config/moveit_controllers.yaml\n'}
+[1.119324] (ur5_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_moveit_config/share/ur5_moveit_config/config/pilz_cartesian_limits.yaml\n'}
+[1.123934] (ur5_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_moveit_config/share/ur5_moveit_config/config/ros2_controllers.yaml\n'}
+[1.127943] (ur5_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_moveit_config/share/ur5_moveit_config/config/ur5.ros2_control.xacro\n'}
+[1.128557] (moveit_servo) StdoutLine: {'line': b'[  3%] \x1b[32mBuilding CXX object CMakeFiles/moveit_servo_lib_parameters.dir/src/servo_parameters.cpp.o\x1b[0m\n'}
+[1.128603] (moveit_servo) StdoutLine: {'line': b'[  6%] \x1b[32mBuilding CXX object CMakeFiles/moveit_servo_lib_parameters.dir/src/parameter_descriptor_builder.cpp.o\x1b[0m\n'}
+[1.128659] (moveit_servo) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o\x1b[0m\n'}
+[1.128690] (moveit_servo) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o\x1b[0m\n'}
+[1.129483] (moveit_servo) StdoutLine: {'line': b'[ 15%] \x1b[32mBuilding CXX object CMakeFiles/fake_command_publisher.dir/test/publish_fake_jog_commands.cpp.o\x1b[0m\n'}
+[1.129572] (moveit_servo) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding CXX object CMakeFiles/servo_controller_input.dir/src/teleop_demo/joystick_servo_example.cpp.o\x1b[0m\n'}
+[1.132147] (ur5_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_moveit_config/share/ur5_moveit_config/config/ur5.srdf\n'}
+[1.137138] (ur5_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_moveit_config/share/ur5_moveit_config/config/ur5.urdf.xacro\n'}
+[1.142879] (ur5_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_moveit_config/share/ur5_moveit_config/config/ur5_simulated_config.yaml\n'}
+[1.148509] (ur5_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/ur5_moveit_config/share/ur5_moveit_config/.setup_assistant\n'}
+[1.160256] (ur5_moveit_config) CommandEnded: {'returncode': 0}
+[1.161191] (ur5_moveit_config) JobEnded: {'identifier': 'ur5_moveit_config', 'rc': 0}
+[1.205655] (-) TimerEvent: {}
+[1.305870] (-) TimerEvent: {}
+[1.406092] (-) TimerEvent: {}
+[1.506330] (-) TimerEvent: {}
+[1.514801] (moveit_servo) StdoutLine: {'line': b'[ 21%] \x1b[32m\x1b[1mLinking CXX static library libgtest_main.a\x1b[0m\n'}
+[1.537397] (moveit_servo) StdoutLine: {'line': b'[ 21%] Built target gtest_main\n'}
+[1.606421] (-) TimerEvent: {}
+[1.707533] (-) TimerEvent: {}
+[1.807766] (-) TimerEvent: {}
+[1.828346] (moveit_servo) StderrLine: {'line': b'\x1b[01m\x1b[K/home/robot/code/ur5_simulation/ur5_simulation/src/moveit_servo/src/teleop_demo/joystick_servo_example.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kbool convertJoyToCmd(const std::vector<float, std::allocator<float> >&, const std::vector<int, std::allocator<int> >&, std::unique_ptr<geometry_msgs::msg::TwistStamped_<std::allocator<void> >, std::default_delete<geometry_msgs::msg::TwistStamped_<std::allocator<void> > > >&, std::unique_ptr<control_msgs::msg::JointJog_<std::allocator<void> >, std::default_delete<control_msgs::msg::JointJog_<std::allocator<void> > > >&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[1.828504] (moveit_servo) StderrLine: {'line': b'\x1b[01m\x1b[K/home/robot/code/ur5_simulation/ur5_simulation/src/moveit_servo/src/teleop_demo/joystick_servo_example.cpp:106:78:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kbuttons\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.828540] (moveit_servo) StderrLine: {'line': b'  106 | bool convertJoyToCmd(const std::vector<float>& axes, \x1b[01;35m\x1b[Kconst std::vector<int>& buttons\x1b[m\x1b[K,\n'}
+[1.828572] (moveit_servo) StderrLine: {'line': b'      |                                                      \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[1.828601] (moveit_servo) StderrLine: {'line': b'\x1b[01m\x1b[K/home/robot/code/ur5_simulation/ur5_simulation/src/moveit_servo/src/teleop_demo/joystick_servo_example.cpp:108:68:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kjoint\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.828639] (moveit_servo) StderrLine: {'line': b'  108 |                      \x1b[01;35m\x1b[Kstd::unique_ptr<control_msgs::msg::JointJog>& joint\x1b[m\x1b[K)\n'}
+[1.828666] (moveit_servo) StderrLine: {'line': b'      |                      \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~\x1b[m\x1b[K\n'}
+[1.907869] (-) TimerEvent: {}
+[2.008268] (-) TimerEvent: {}
+[2.108685] (-) TimerEvent: {}
+[2.208972] (-) TimerEvent: {}
+[2.309237] (-) TimerEvent: {}
+[2.409499] (-) TimerEvent: {}
+[2.509812] (-) TimerEvent: {}
+[2.610065] (-) TimerEvent: {}
+[2.710368] (-) TimerEvent: {}
+[2.810752] (-) TimerEvent: {}
+[2.911251] (-) TimerEvent: {}
+[3.011869] (-) TimerEvent: {}
+[3.112093] (-) TimerEvent: {}
+[3.212928] (-) TimerEvent: {}
+[3.313202] (-) TimerEvent: {}
+[3.413571] (-) TimerEvent: {}
+[3.478121] (moveit_servo) StdoutLine: {'line': b'[ 24%] \x1b[32m\x1b[1mLinking CXX executable fake_command_publisher\x1b[0m\n'}
+[3.513666] (-) TimerEvent: {}
+[3.547473] (moveit_servo) StdoutLine: {'line': b'[ 24%] Built target fake_command_publisher\n'}
+[3.613782] (-) TimerEvent: {}
+[3.714061] (-) TimerEvent: {}
+[3.814336] (-) TimerEvent: {}
+[3.914753] (-) TimerEvent: {}
+[4.015090] (-) TimerEvent: {}
+[4.115351] (-) TimerEvent: {}
+[4.215645] (-) TimerEvent: {}
+[4.315897] (-) TimerEvent: {}
+[4.416213] (-) TimerEvent: {}
+[4.516664] (-) TimerEvent: {}
+[4.556899] (moveit_servo) StdoutLine: {'line': b'[ 27%] \x1b[32m\x1b[1mLinking CXX static library libgtest.a\x1b[0m\n'}
+[4.580741] (moveit_servo) StdoutLine: {'line': b'[ 27%] Built target gtest\n'}
+[4.616754] (-) TimerEvent: {}
+[4.716983] (-) TimerEvent: {}
+[4.817322] (-) TimerEvent: {}
+[4.917592] (-) TimerEvent: {}
+[5.017844] (-) TimerEvent: {}
+[5.118636] (-) TimerEvent: {}
+[5.219114] (-) TimerEvent: {}
+[5.320165] (-) TimerEvent: {}
+[5.420412] (-) TimerEvent: {}
+[5.520667] (-) TimerEvent: {}
+[5.620935] (-) TimerEvent: {}
+[5.721839] (-) TimerEvent: {}
+[5.822248] (-) TimerEvent: {}
+[5.922501] (-) TimerEvent: {}
+[5.923576] (moveit_servo) StdoutLine: {'line': b'[ 30%] \x1b[32m\x1b[1mLinking CXX shared library libmoveit_servo_lib_parameters.so\x1b[0m\n'}
+[6.020809] (moveit_servo) StdoutLine: {'line': b'[ 30%] Built target moveit_servo_lib_parameters\n'}
+[6.022576] (-) TimerEvent: {}
+[6.033166] (moveit_servo) StdoutLine: {'line': b'[ 36%] \x1b[32mBuilding CXX object CMakeFiles/moveit_servo_lib.dir/src/enforce_limits.cpp.o\x1b[0m\n'}
+[6.033327] (moveit_servo) StdoutLine: {'line': b'[ 36%] \x1b[32mBuilding CXX object CMakeFiles/moveit_servo_lib.dir/src/collision_check.cpp.o\x1b[0m\n'}
+[6.033791] (moveit_servo) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/moveit_servo_lib.dir/src/servo.cpp.o\x1b[0m\n'}
+[6.033837] (moveit_servo) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/test_servo_integration.dir/test/test_servo_interface.cpp.o\x1b[0m\n'}
+[6.034311] (moveit_servo) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object CMakeFiles/test_servo_collision.dir/test/test_servo_collision.cpp.o\x1b[0m\n'}
+[6.034348] (moveit_servo) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding CXX object CMakeFiles/moveit_servo_lib.dir/src/servo_calcs.cpp.o\x1b[0m\n'}
+[6.034665] (moveit_servo) StdoutLine: {'line': b'[ 51%] \x1b[32mBuilding CXX object CMakeFiles/moveit_servo_lib.dir/src/utilities.cpp.o\x1b[0m\n'}
+[6.122677] (-) TimerEvent: {}
+[6.223223] (-) TimerEvent: {}
+[6.323470] (-) TimerEvent: {}
+[6.423751] (-) TimerEvent: {}
+[6.524008] (-) TimerEvent: {}
+[6.624801] (-) TimerEvent: {}
+[6.668616] (moveit_servo) StdoutLine: {'line': b'[ 54%] \x1b[32m\x1b[1mLinking CXX shared library libservo_controller_input.so\x1b[0m\n'}
+[6.725020] (-) TimerEvent: {}
+[6.825607] (-) TimerEvent: {}
+[6.925893] (-) TimerEvent: {}
+[6.975932] (moveit_servo) StdoutLine: {'line': b'[ 54%] Built target servo_controller_input\n'}
+[7.025998] (-) TimerEvent: {}
+[7.126268] (-) TimerEvent: {}
+[7.226583] (-) TimerEvent: {}
+[7.326860] (-) TimerEvent: {}
+[7.427184] (-) TimerEvent: {}
+[7.528761] (-) TimerEvent: {}
+[7.629040] (-) TimerEvent: {}
+[7.729714] (-) TimerEvent: {}
+[7.831437] (-) TimerEvent: {}
+[7.931855] (-) TimerEvent: {}
+[8.032521] (-) TimerEvent: {}
+[8.132823] (-) TimerEvent: {}
+[8.233195] (-) TimerEvent: {}
+[8.335306] (-) TimerEvent: {}
+[8.356329] (moveit_servo) StderrLine: {'line': b'\x1b[01m\x1b[K/home/robot/code/ur5_simulation/ur5_simulation/src/moveit_servo/src/utilities.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kdouble moveit_servo::velocityScalingFactorForSingularity(const moveit::core::JointModelGroup*, const VectorXd&, const Eigen::JacobiSVD<Eigen::Matrix<double, -1, -1>, 2>&, const MatrixXd&, double, double, double, rclcpp::Clock&, moveit::core::RobotStatePtr&, moveit_servo::StatusCode&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[8.356485] (moveit_servo) StderrLine: {'line': b'\x1b[01m\x1b[K/home/robot/code/ur5_simulation/ur5_simulation/src/moveit_servo/src/utilities.cpp:92:57:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Khard_stop_singularity_threshold\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[8.356523] (moveit_servo) StderrLine: {'line': b'   92 |                                            \x1b[01;35m\x1b[Kconst double hard_stop_singularity_threshold\x1b[m\x1b[K,\n'}
+[8.356555] (moveit_servo) StderrLine: {'line': b'      |                                            \x1b[01;35m\x1b[K~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[8.356583] (moveit_servo) StderrLine: {'line': b'\x1b[01m\x1b[K/home/robot/code/ur5_simulation/ur5_simulation/src/moveit_servo/src/utilities.cpp:93:57:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Klower_singularity_threshold\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[8.356611] (moveit_servo) StderrLine: {'line': b'   93 |                                            \x1b[01;35m\x1b[Kconst double lower_singularity_threshold\x1b[m\x1b[K,\n'}
+[8.356639] (moveit_servo) StderrLine: {'line': b'      |                                            \x1b[01;35m\x1b[K~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[8.356665] (moveit_servo) StderrLine: {'line': b'\x1b[01m\x1b[K/home/robot/code/ur5_simulation/ur5_simulation/src/moveit_servo/src/utilities.cpp:94:57:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kleaving_singularity_threshold_multiplier\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[8.356693] (moveit_servo) StderrLine: {'line': b'   94 |                                            \x1b[01;35m\x1b[Kconst double leaving_singularity_threshold_multiplier\x1b[m\x1b[K, rclcpp::Clock& clock,\n'}
+[8.356721] (moveit_servo) StderrLine: {'line': b'      |                                            \x1b[01;35m\x1b[K~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[8.356747] (moveit_servo) StderrLine: {'line': b'\x1b[01m\x1b[K/home/robot/code/ur5_simulation/ur5_simulation/src/moveit_servo/src/utilities.cpp:94:114:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kclock\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[8.356782] (moveit_servo) StderrLine: {'line': b'   94 |                                            const double leaving_singularity_threshold_multiplier, \x1b[01;35m\x1b[Krclcpp::Clock& clock\x1b[m\x1b[K,\n'}
+[8.356808] (moveit_servo) StderrLine: {'line': b'      |                                                                                                   \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~^~~~~\x1b[m\x1b[K\n'}
+[8.356834] (moveit_servo) StderrLine: {'line': b'\x1b[01m\x1b[K/home/robot/code/ur5_simulation/ur5_simulation/src/moveit_servo/src/utilities.cpp:95:100:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kstatus\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[8.356860] (moveit_servo) StderrLine: {'line': b'   95 |                                            moveit::core::RobotStatePtr& current_state, \x1b[01;35m\x1b[KStatusCode& status\x1b[m\x1b[K)\n'}
+[8.356888] (moveit_servo) StderrLine: {'line': b'      |                                                                                        \x1b[01;35m\x1b[K~~~~~~~~~~~~^~~~~~\x1b[m\x1b[K\n'}
+[8.435409] (-) TimerEvent: {}
+[8.535739] (-) TimerEvent: {}
+[8.636073] (-) TimerEvent: {}
+[8.736385] (-) TimerEvent: {}
+[8.837142] (-) TimerEvent: {}
+[8.937503] (-) TimerEvent: {}
+[9.038825] (-) TimerEvent: {}
+[9.139084] (-) TimerEvent: {}
+[9.239351] (-) TimerEvent: {}
+[9.339707] (-) TimerEvent: {}
+[9.442064] (-) TimerEvent: {}
+[9.542332] (-) TimerEvent: {}
+[9.643111] (-) TimerEvent: {}
+[9.745535] (-) TimerEvent: {}
+[9.845812] (-) TimerEvent: {}
+[9.946410] (-) TimerEvent: {}
+[9.961932] (moveit_servo) StderrLine: {'line': b'\x1b[01m\x1b[K/home/robot/code/ur5_simulation/ur5_simulation/src/moveit_servo/src/servo_calcs.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kbool moveit_servo::ServoCalcs::internalServoUpdate(Eigen::ArrayXd&, trajectory_msgs::msg::JointTrajectory&, moveit_servo::ServoType)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[9.962100] (moveit_servo) StderrLine: {'line': b'\x1b[01m\x1b[K/home/robot/code/ur5_simulation/ur5_simulation/src/moveit_servo/src/servo_calcs.cpp:672:54:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kservo_type\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[9.962140] (moveit_servo) StderrLine: {'line': b'  672 |                                      \x1b[01;35m\x1b[Kconst ServoType servo_type\x1b[m\x1b[K)\n'}
+[9.962173] (moveit_servo) StderrLine: {'line': b'      |                                      \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~^~~~~~~~~~\x1b[m\x1b[K\n'}
+[10.046509] (-) TimerEvent: {}
+[10.146814] (-) TimerEvent: {}
+[10.247234] (-) TimerEvent: {}
+[10.347524] (-) TimerEvent: {}
+[10.450260] (-) TimerEvent: {}
+[10.550535] (-) TimerEvent: {}
+[10.650843] (-) TimerEvent: {}
+[10.751234] (-) TimerEvent: {}
+[10.851771] (-) TimerEvent: {}
+[10.952018] (-) TimerEvent: {}
+[11.052257] (-) TimerEvent: {}
+[11.152518] (-) TimerEvent: {}
+[11.252817] (-) TimerEvent: {}
+[11.353237] (-) TimerEvent: {}
+[11.453577] (-) TimerEvent: {}
+[11.553869] (-) TimerEvent: {}
+[11.654152] (-) TimerEvent: {}
+[11.754416] (-) TimerEvent: {}
+[11.854701] (-) TimerEvent: {}
+[11.954981] (-) TimerEvent: {}
+[12.055811] (-) TimerEvent: {}
+[12.156070] (-) TimerEvent: {}
+[12.256362] (-) TimerEvent: {}
+[12.357535] (-) TimerEvent: {}
+[12.457892] (-) TimerEvent: {}
+[12.558165] (-) TimerEvent: {}
+[12.658466] (-) TimerEvent: {}
+[12.758712] (-) TimerEvent: {}
+[12.858964] (-) TimerEvent: {}
+[12.959233] (-) TimerEvent: {}
+[13.059534] (-) TimerEvent: {}
+[13.160040] (-) TimerEvent: {}
+[13.260519] (-) TimerEvent: {}
+[13.360986] (-) TimerEvent: {}
+[13.461479] (-) TimerEvent: {}
+[13.561832] (-) TimerEvent: {}
+[13.664141] (-) TimerEvent: {}
+[13.764396] (-) TimerEvent: {}
+[13.864660] (-) TimerEvent: {}
+[13.964926] (-) TimerEvent: {}
+[14.065553] (-) TimerEvent: {}
+[14.166118] (-) TimerEvent: {}
+[14.266415] (-) TimerEvent: {}
+[14.366697] (-) TimerEvent: {}
+[14.466995] (-) TimerEvent: {}
+[14.567360] (-) TimerEvent: {}
+[14.667637] (-) TimerEvent: {}
+[14.767945] (-) TimerEvent: {}
+[14.868338] (-) TimerEvent: {}
+[14.968766] (-) TimerEvent: {}
+[15.069124] (-) TimerEvent: {}
+[15.169925] (-) TimerEvent: {}
+[15.270522] (-) TimerEvent: {}
+[15.370762] (-) TimerEvent: {}
+[15.471782] (-) TimerEvent: {}
+[15.572040] (-) TimerEvent: {}
+[15.672325] (-) TimerEvent: {}
+[15.772609] (-) TimerEvent: {}
+[15.872894] (-) TimerEvent: {}
+[15.973166] (-) TimerEvent: {}
+[16.073443] (-) TimerEvent: {}
+[16.173989] (-) TimerEvent: {}
+[16.274469] (-) TimerEvent: {}
+[16.374987] (-) TimerEvent: {}
+[16.475269] (-) TimerEvent: {}
+[16.575594] (-) TimerEvent: {}
+[16.675920] (-) TimerEvent: {}
+[16.776688] (-) TimerEvent: {}
+[16.876961] (-) TimerEvent: {}
+[16.977250] (-) TimerEvent: {}
+[17.077499] (-) TimerEvent: {}
+[17.177730] (-) TimerEvent: {}
+[17.277953] (-) TimerEvent: {}
+[17.378194] (-) TimerEvent: {}
+[17.478461] (-) TimerEvent: {}
+[17.578699] (-) TimerEvent: {}
+[17.678941] (-) TimerEvent: {}
+[17.779544] (-) TimerEvent: {}
+[17.879802] (-) TimerEvent: {}
+[17.981376] (-) TimerEvent: {}
+[18.081634] (-) TimerEvent: {}
+[18.182053] (-) TimerEvent: {}
+[18.282389] (-) TimerEvent: {}
+[18.382698] (-) TimerEvent: {}
+[18.483001] (-) TimerEvent: {}
+[18.583265] (-) TimerEvent: {}
+[18.684663] (-) TimerEvent: {}
+[18.784918] (-) TimerEvent: {}
+[18.885165] (-) TimerEvent: {}
+[18.985752] (-) TimerEvent: {}
+[19.086685] (-) TimerEvent: {}
+[19.186999] (-) TimerEvent: {}
+[19.287907] (-) TimerEvent: {}
+[19.388290] (-) TimerEvent: {}
+[19.493397] (-) TimerEvent: {}
+[19.593643] (-) TimerEvent: {}
+[19.693907] (-) TimerEvent: {}
+[19.724473] (moveit_servo) StdoutLine: {'line': b'[ 57%] \x1b[32m\x1b[1mLinking CXX executable test_servo_collision\x1b[0m\n'}
+[19.794137] (-) TimerEvent: {}
+[19.894814] (-) TimerEvent: {}
+[19.909277] (moveit_servo) StdoutLine: {'line': b'[ 57%] Built target test_servo_collision\n'}
+[19.994869] (-) TimerEvent: {}
+[20.095117] (-) TimerEvent: {}
+[20.195642] (-) TimerEvent: {}
+[20.295900] (-) TimerEvent: {}
+[20.396252] (-) TimerEvent: {}
+[20.496622] (-) TimerEvent: {}
+[20.596960] (-) TimerEvent: {}
+[20.697204] (-) TimerEvent: {}
+[20.799311] (-) TimerEvent: {}
+[20.899775] (-) TimerEvent: {}
+[21.000049] (-) TimerEvent: {}
+[21.102290] (-) TimerEvent: {}
+[21.203412] (-) TimerEvent: {}
+[21.303637] (-) TimerEvent: {}
+[21.403834] (-) TimerEvent: {}
+[21.431529] (moveit_servo) StdoutLine: {'line': b'[ 60%] \x1b[32m\x1b[1mLinking CXX executable test_servo_integration\x1b[0m\n'}
+[21.503923] (-) TimerEvent: {}
+[21.609760] (-) TimerEvent: {}
+[21.637040] (moveit_servo) StdoutLine: {'line': b'[ 60%] Built target test_servo_integration\n'}
+[21.709855] (-) TimerEvent: {}
+[21.810125] (-) TimerEvent: {}
+[21.910405] (-) TimerEvent: {}
+[22.012267] (-) TimerEvent: {}
+[22.112528] (-) TimerEvent: {}
+[22.212783] (-) TimerEvent: {}
+[22.313770] (-) TimerEvent: {}
+[22.414119] (-) TimerEvent: {}
+[22.514404] (-) TimerEvent: {}
+[22.614665] (-) TimerEvent: {}
+[22.714966] (-) TimerEvent: {}
+[22.815825] (-) TimerEvent: {}
+[22.916171] (-) TimerEvent: {}
+[23.016425] (-) TimerEvent: {}
+[23.116684] (-) TimerEvent: {}
+[23.216934] (-) TimerEvent: {}
+[23.317570] (-) TimerEvent: {}
+[23.417827] (-) TimerEvent: {}
+[23.518053] (-) TimerEvent: {}
+[23.620025] (-) TimerEvent: {}
+[23.720250] (-) TimerEvent: {}
+[23.820509] (-) TimerEvent: {}
+[23.920766] (-) TimerEvent: {}
+[24.021029] (-) TimerEvent: {}
+[24.121372] (-) TimerEvent: {}
+[24.221642] (-) TimerEvent: {}
+[24.322087] (-) TimerEvent: {}
+[24.422472] (-) TimerEvent: {}
+[24.522710] (-) TimerEvent: {}
+[24.622939] (-) TimerEvent: {}
+[24.723858] (-) TimerEvent: {}
+[24.825884] (-) TimerEvent: {}
+[24.926385] (-) TimerEvent: {}
+[25.027553] (-) TimerEvent: {}
+[25.127800] (-) TimerEvent: {}
+[25.229404] (-) TimerEvent: {}
+[25.329678] (-) TimerEvent: {}
+[25.429994] (-) TimerEvent: {}
+[25.530380] (-) TimerEvent: {}
+[25.655859] (-) TimerEvent: {}
+[25.756101] (-) TimerEvent: {}
+[25.857352] (-) TimerEvent: {}
+[25.958304] (-) TimerEvent: {}
+[26.058557] (-) TimerEvent: {}
+[26.158798] (-) TimerEvent: {}
+[26.259052] (-) TimerEvent: {}
+[26.359299] (-) TimerEvent: {}
+[26.462244] (-) TimerEvent: {}
+[26.562473] (-) TimerEvent: {}
+[26.662701] (-) TimerEvent: {}
+[26.762920] (-) TimerEvent: {}
+[26.863141] (-) TimerEvent: {}
+[26.963373] (-) TimerEvent: {}
+[27.063629] (-) TimerEvent: {}
+[27.164059] (-) TimerEvent: {}
+[27.264306] (-) TimerEvent: {}
+[27.364505] (-) TimerEvent: {}
+[27.464749] (-) TimerEvent: {}
+[27.564995] (-) TimerEvent: {}
+[27.665251] (-) TimerEvent: {}
+[27.765503] (-) TimerEvent: {}
+[27.865873] (-) TimerEvent: {}
+[27.966253] (-) TimerEvent: {}
+[28.066485] (-) TimerEvent: {}
+[28.166710] (-) TimerEvent: {}
+[28.266954] (-) TimerEvent: {}
+[28.367186] (-) TimerEvent: {}
+[28.467445] (-) TimerEvent: {}
+[28.568779] (-) TimerEvent: {}
+[28.669022] (-) TimerEvent: {}
+[28.769259] (-) TimerEvent: {}
+[28.869507] (-) TimerEvent: {}
+[28.969747] (-) TimerEvent: {}
+[29.070000] (-) TimerEvent: {}
+[29.170299] (-) TimerEvent: {}
+[29.270555] (-) TimerEvent: {}
+[29.370826] (-) TimerEvent: {}
+[29.471373] (-) TimerEvent: {}
+[29.571664] (-) TimerEvent: {}
+[29.671927] (-) TimerEvent: {}
+[29.772148] (-) TimerEvent: {}
+[29.872513] (-) TimerEvent: {}
+[29.973225] (-) TimerEvent: {}
+[30.073416] (moveit_servo) StdoutLine: {'line': b'[ 63%] \x1b[32m\x1b[1mLinking CXX shared library libmoveit_servo_lib.so\x1b[0m\n'}
+[30.073521] (-) TimerEvent: {}
+[30.173696] (-) TimerEvent: {}
+[30.273943] (-) TimerEvent: {}
+[30.276571] (moveit_servo) StdoutLine: {'line': b'[ 63%] Built target moveit_servo_lib\n'}
+[30.289817] (moveit_servo) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/servo_calcs_unit_tests.dir/test/servo_calcs_unit_tests.cpp.o\x1b[0m\n'}
+[30.289965] (moveit_servo) StdoutLine: {'line': b'[ 69%] \x1b[32mBuilding CXX object CMakeFiles/pose_tracking.dir/src/pose_tracking.cpp.o\x1b[0m\n'}
+[30.289997] (moveit_servo) StdoutLine: {'line': b'[ 72%] \x1b[32mBuilding CXX object CMakeFiles/servo_node.dir/src/servo_node.cpp.o\x1b[0m\n'}
+[30.374049] (-) TimerEvent: {}
+[30.474270] (-) TimerEvent: {}
+[30.574557] (-) TimerEvent: {}
+[30.674902] (-) TimerEvent: {}
+[30.775190] (-) TimerEvent: {}
+[30.875372] (-) TimerEvent: {}
+[30.977344] (-) TimerEvent: {}
+[31.077567] (-) TimerEvent: {}
+[31.177924] (-) TimerEvent: {}
+[31.278277] (-) TimerEvent: {}
+[31.378878] (-) TimerEvent: {}
+[31.479113] (-) TimerEvent: {}
+[31.579699] (-) TimerEvent: {}
+[31.680224] (-) TimerEvent: {}
+[31.780514] (-) TimerEvent: {}
+[31.880794] (-) TimerEvent: {}
+[31.981246] (-) TimerEvent: {}
+[32.083386] (-) TimerEvent: {}
+[32.183708] (-) TimerEvent: {}
+[32.284409] (-) TimerEvent: {}
+[32.385565] (-) TimerEvent: {}
+[32.485885] (-) TimerEvent: {}
+[32.586321] (-) TimerEvent: {}
+[32.686699] (-) TimerEvent: {}
+[32.787132] (-) TimerEvent: {}
+[32.887370] (-) TimerEvent: {}
+[32.987594] (-) TimerEvent: {}
+[33.087844] (-) TimerEvent: {}
+[33.188084] (-) TimerEvent: {}
+[33.288325] (-) TimerEvent: {}
+[33.388583] (-) TimerEvent: {}
+[33.488860] (-) TimerEvent: {}
+[33.589098] (-) TimerEvent: {}
+[33.689337] (-) TimerEvent: {}
+[33.789577] (-) TimerEvent: {}
+[33.889812] (-) TimerEvent: {}
+[33.990112] (-) TimerEvent: {}
+[34.090347] (-) TimerEvent: {}
+[34.190745] (-) TimerEvent: {}
+[34.293263] (-) TimerEvent: {}
+[34.393937] (-) TimerEvent: {}
+[34.494260] (-) TimerEvent: {}
+[34.594532] (-) TimerEvent: {}
+[34.694934] (-) TimerEvent: {}
+[34.798337] (-) TimerEvent: {}
+[34.898571] (-) TimerEvent: {}
+[34.999357] (-) TimerEvent: {}
+[35.099556] (-) TimerEvent: {}
+[35.199797] (-) TimerEvent: {}
+[35.300035] (-) TimerEvent: {}
+[35.401443] (-) TimerEvent: {}
+[35.501647] (-) TimerEvent: {}
+[35.601881] (-) TimerEvent: {}
+[35.702603] (-) TimerEvent: {}
+[35.802977] (-) TimerEvent: {}
+[35.903217] (-) TimerEvent: {}
+[36.003448] (-) TimerEvent: {}
+[36.103685] (-) TimerEvent: {}
+[36.111376] (moveit_servo) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX shared library libservo_node.so\x1b[0m\n'}
+[36.203772] (-) TimerEvent: {}
+[36.248187] (moveit_servo) StdoutLine: {'line': b'[ 75%] Built target servo_node\n'}
+[36.261794] (moveit_servo) StdoutLine: {'line': b'[ 78%] \x1b[32mBuilding CXX object CMakeFiles/servo_node_main.dir/src/servo_node_main.cpp.o\x1b[0m\n'}
+[36.303972] (-) TimerEvent: {}
+[36.404398] (-) TimerEvent: {}
+[36.504653] (-) TimerEvent: {}
+[36.605021] (-) TimerEvent: {}
+[36.705495] (-) TimerEvent: {}
+[36.806329] (-) TimerEvent: {}
+[36.906556] (-) TimerEvent: {}
+[37.011155] (-) TimerEvent: {}
+[37.111372] (-) TimerEvent: {}
+[37.212718] (-) TimerEvent: {}
+[37.312987] (-) TimerEvent: {}
+[37.413395] (-) TimerEvent: {}
+[37.514709] (-) TimerEvent: {}
+[37.614971] (-) TimerEvent: {}
+[37.715217] (-) TimerEvent: {}
+[37.815482] (-) TimerEvent: {}
+[37.915737] (-) TimerEvent: {}
+[38.016069] (-) TimerEvent: {}
+[38.117951] (-) TimerEvent: {}
+[38.218427] (-) TimerEvent: {}
+[38.318675] (-) TimerEvent: {}
+[38.419208] (-) TimerEvent: {}
+[38.519493] (-) TimerEvent: {}
+[38.619873] (-) TimerEvent: {}
+[38.720331] (-) TimerEvent: {}
+[38.820591] (-) TimerEvent: {}
+[38.921504] (-) TimerEvent: {}
+[39.022425] (-) TimerEvent: {}
+[39.122655] (-) TimerEvent: {}
+[39.222905] (-) TimerEvent: {}
+[39.323166] (-) TimerEvent: {}
+[39.424360] (-) TimerEvent: {}
+[39.524691] (-) TimerEvent: {}
+[39.625337] (-) TimerEvent: {}
+[39.725590] (-) TimerEvent: {}
+[39.825936] (-) TimerEvent: {}
+[39.926336] (-) TimerEvent: {}
+[40.027070] (-) TimerEvent: {}
+[40.035682] (moveit_servo) StdoutLine: {'line': b'[ 81%] \x1b[32m\x1b[1mLinking CXX shared library libpose_tracking.so\x1b[0m\n'}
+[40.127162] (-) TimerEvent: {}
+[40.183426] (moveit_servo) StdoutLine: {'line': b'[ 81%] Built target pose_tracking\n'}
+[40.196308] (moveit_servo) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding CXX object CMakeFiles/test_servo_pose_tracking.dir/test/pose_tracking_test.cpp.o\x1b[0m\n'}
+[40.196422] (moveit_servo) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding CXX object CMakeFiles/servo_pose_tracking_demo.dir/src/cpp_interface_demo/pose_tracking_demo.cpp.o\x1b[0m\n'}
+[40.228582] (-) TimerEvent: {}
+[40.328849] (-) TimerEvent: {}
+[40.429154] (-) TimerEvent: {}
+[40.529568] (-) TimerEvent: {}
+[40.629850] (-) TimerEvent: {}
+[40.730148] (-) TimerEvent: {}
+[40.830526] (-) TimerEvent: {}
+[40.930843] (-) TimerEvent: {}
+[41.031131] (-) TimerEvent: {}
+[41.131397] (-) TimerEvent: {}
+[41.166560] (moveit_servo) StdoutLine: {'line': b'[ 90%] \x1b[32m\x1b[1mLinking CXX executable servo_calcs_unit_tests\x1b[0m\n'}
+[41.215961] (moveit_servo) StdoutLine: {'line': b'[ 93%] \x1b[32m\x1b[1mLinking CXX executable servo_node_main\x1b[0m\n'}
+[41.231520] (-) TimerEvent: {}
+[41.331829] (-) TimerEvent: {}
+[41.366504] (moveit_servo) StdoutLine: {'line': b'[ 93%] Built target servo_calcs_unit_tests\n'}
+[41.388715] (moveit_servo) StdoutLine: {'line': b'[ 93%] Built target servo_node_main\n'}
+[41.431932] (-) TimerEvent: {}
+[41.532257] (-) TimerEvent: {}
+[41.632514] (-) TimerEvent: {}
+[41.732807] (-) TimerEvent: {}
+[41.833234] (-) TimerEvent: {}
+[41.933493] (-) TimerEvent: {}
+[42.033726] (-) TimerEvent: {}
+[42.134078] (-) TimerEvent: {}
+[42.234522] (-) TimerEvent: {}
+[42.335899] (-) TimerEvent: {}
+[42.436158] (-) TimerEvent: {}
+[42.536420] (-) TimerEvent: {}
+[42.637044] (-) TimerEvent: {}
+[42.737251] (-) TimerEvent: {}
+[42.837523] (-) TimerEvent: {}
+[42.937893] (-) TimerEvent: {}
+[43.040257] (-) TimerEvent: {}
+[43.140531] (-) TimerEvent: {}
+[43.240787] (-) TimerEvent: {}
+[43.341035] (-) TimerEvent: {}
+[43.441359] (-) TimerEvent: {}
+[43.544384] (-) TimerEvent: {}
+[43.644607] (-) TimerEvent: {}
+[43.744852] (-) TimerEvent: {}
+[43.846287] (-) TimerEvent: {}
+[43.947154] (-) TimerEvent: {}
+[44.047400] (-) TimerEvent: {}
+[44.147632] (-) TimerEvent: {}
+[44.247898] (-) TimerEvent: {}
+[44.348229] (-) TimerEvent: {}
+[44.449030] (-) TimerEvent: {}
+[44.550424] (-) TimerEvent: {}
+[44.650683] (-) TimerEvent: {}
+[44.751920] (-) TimerEvent: {}
+[44.852167] (-) TimerEvent: {}
+[44.952406] (-) TimerEvent: {}
+[45.052637] (-) TimerEvent: {}
+[45.152872] (-) TimerEvent: {}
+[45.253148] (-) TimerEvent: {}
+[45.353384] (-) TimerEvent: {}
+[45.453632] (-) TimerEvent: {}
+[45.553862] (-) TimerEvent: {}
+[45.654339] (-) TimerEvent: {}
+[45.758063] (-) TimerEvent: {}
+[45.858320] (-) TimerEvent: {}
+[45.958592] (-) TimerEvent: {}
+[46.058837] (-) TimerEvent: {}
+[46.159080] (-) TimerEvent: {}
+[46.259546] (-) TimerEvent: {}
+[46.359806] (-) TimerEvent: {}
+[46.460007] (-) TimerEvent: {}
+[46.560246] (-) TimerEvent: {}
+[46.660485] (-) TimerEvent: {}
+[46.760725] (-) TimerEvent: {}
+[46.860987] (-) TimerEvent: {}
+[46.961231] (-) TimerEvent: {}
+[47.061675] (-) TimerEvent: {}
+[47.162218] (-) TimerEvent: {}
+[47.262441] (-) TimerEvent: {}
+[47.362682] (-) TimerEvent: {}
+[47.462955] (-) TimerEvent: {}
+[47.563226] (-) TimerEvent: {}
+[47.663588] (-) TimerEvent: {}
+[47.765402] (-) TimerEvent: {}
+[47.866304] (-) TimerEvent: {}
+[47.966571] (-) TimerEvent: {}
+[48.067120] (-) TimerEvent: {}
+[48.167475] (-) TimerEvent: {}
+[48.268216] (-) TimerEvent: {}
+[48.368470] (-) TimerEvent: {}
+[48.469449] (-) TimerEvent: {}
+[48.569698] (-) TimerEvent: {}
+[48.618425] (moveit_servo) StdoutLine: {'line': b'[ 96%] \x1b[32m\x1b[1mLinking CXX executable servo_pose_tracking_demo\x1b[0m\n'}
+[48.669770] (-) TimerEvent: {}
+[48.769986] (-) TimerEvent: {}
+[48.826074] (moveit_servo) StdoutLine: {'line': b'[ 96%] Built target servo_pose_tracking_demo\n'}
+[48.870075] (-) TimerEvent: {}
+[48.973244] (-) TimerEvent: {}
+[49.073522] (-) TimerEvent: {}
+[49.173791] (-) TimerEvent: {}
+[49.276245] (-) TimerEvent: {}
+[49.376473] (-) TimerEvent: {}
+[49.476728] (-) TimerEvent: {}
+[49.577007] (-) TimerEvent: {}
+[49.677383] (-) TimerEvent: {}
+[49.777776] (-) TimerEvent: {}
+[49.878112] (-) TimerEvent: {}
+[49.974656] (moveit_servo) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable test_servo_pose_tracking\x1b[0m\n'}
+[49.978194] (-) TimerEvent: {}
+[50.079729] (-) TimerEvent: {}
+[50.179952] (-) TimerEvent: {}
+[50.190952] (moveit_servo) StdoutLine: {'line': b'[100%] Built target test_servo_pose_tracking\n'}
+[50.202099] (moveit_servo) CommandEnded: {'returncode': 0}
+[50.202731] (moveit_servo) JobProgress: {'identifier': 'moveit_servo', 'progress': 'install'}
+[50.202877] (moveit_servo) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/robot/code/ur5_simulation/build/moveit_servo'], 'cwd': '/home/robot/code/ur5_simulation/build/moveit_servo', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('ROS_LIB_PATH', '/opt/ros/humble/lib'), ('CONDA_PROMPT_MODIFIER', ''), ('HTTPS_PROXY', 'http://127.0.0.1:7897/'), ('no_proxy', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'robot'), ('all_proxy', 'socks://127.0.0.1:7897/'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/lib:/usr/local/lib:/usr/lib:/lib:/usr/lib/x86_64-linux-gnu:/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/nvidia/cu13/lib:/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/isaacsim/exts/isaacsim.ros2.bridge/humble/lib'), ('HOME', '/home/robot'), ('CHROME_DESKTOP', 'code-url-handler.desktop'), ('CONDA_SHLVL', '0'), ('TERM_PROGRAM_VERSION', '1.86.2'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('HF_ENDPOINT', 'https://hf-mirror.com'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '2299'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2575'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=9c201294579a02f0d91e19c96959ced7'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/robot/miniforge3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3536086'), ('isaac_sim_package_path', '/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/isaacsim'), ('IM_CONFIG_PHASE', '1'), ('https_proxy', 'http://127.0.0.1:7897/'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'robot'), ('ALL_PROXY', 'socks://127.0.0.1:7897/'), ('ISAAC_ROS2_BRIDGE', '/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/isaacsim/exts/isaacsim.ros2.bridge/humble/lib'), ('http_proxy', 'http://127.0.0.1:7897/'), ('JOURNAL_STREAM', '8:20623'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'robot'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ISAAC_ROS_WS', '/home/robot/workspaces/isaac_ros-dev'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/robot/miniforge3/condabin:/opt/ros/humble/bin:/home/robot/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/robot-System:@/tmp/.ICE-unix/2575,unix/robot-System:/tmp/.ICE-unix/2575'), ('INVOCATION_ID', 'ce336a7dede64e758ab60d6c8dd27d4b'), ('XDG_MENU_PREFIX', 'gnome-'), ('MUJOCO_DIR', '/home/robot/software/mujoco-3.3.7'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/afed831d_b9ff_4db0_9d96_27f680d9fffb'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('MAMBA_ROOT_PREFIX', '/home/robot/miniforge3'), ('DISPLAY', ':1'), ('SYSTEM_LIB_PATH', '/usr/local/lib:/usr/lib:/lib:/usr/lib/x86_64-linux-gnu'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('RMW_IMPLEMENTATION', 'rmw_fastrtps_cpp'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-5ae5784c9c.sock'), ('GNOME_TERMINAL_SERVICE', ':1.13016'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('XML_CATALOG_FILES', 'file:///home/robot/miniforge3/etc/xml/catalog file:///etc/xml/catalog file:///home/robot/miniforge3/etc/xml/catalog file:///etc/xml/catalog'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/robot/miniforge3/bin/python'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', ''), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('_CONDA_EXE', '/home/robot/miniforge3/bin/conda'), ('MAMBA_EXE', '/home/robot/miniforge3/bin/mamba'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/robot/code/ur5_simulation/build/moveit_servo'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/robot/miniforge3/bin/conda'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=9c201294579a02f0d91e19c96959ced7'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7897/'), ('CUDA_LIB_PATH', '/home/robot/miniforge3/envs/isaaclabv2/lib/python3.11/site-packages/nvidia/cu13/lib'), ('CONDA_PREFIX', ''), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[50.208187] (moveit_servo) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[50.208471] (moveit_servo) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[50.208628] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/lib/moveit_servo/servo_node_main\n'}
+[50.215329] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/lib/moveit_servo/servo_pose_tracking_demo\n'}
+[50.220248] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/lib/moveit_servo/fake_command_publisher\n'}
+[50.224643] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/include/moveit_servo/collision_check.h\n'}
+[50.228788] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/include/moveit_servo/enforce_limits.hpp\n'}
+[50.233929] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/include/moveit_servo/make_shared_from_pool.h\n'}
+[50.238333] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/include/moveit_servo/parameter_descriptor_builder.hpp\n'}
+[50.242761] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/include/moveit_servo/pose_tracking.h\n'}
+[50.247433] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/include/moveit_servo/servo.h\n'}
+[50.253928] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/include/moveit_servo/servo_calcs.h\n'}
+[50.261353] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/include/moveit_servo/servo_node.h\n'}
+[50.263608] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/include/moveit_servo/servo_parameters.h\n'}
+[50.267851] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/include/moveit_servo/servo_server.h\n'}
+[50.273234] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/include/moveit_servo/status_codes.h\n'}
+[50.277453] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/include/moveit_servo/utilities.h\n'}
+[50.280019] (-) TimerEvent: {}
+[50.283459] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/share/moveit_servo/launch/pose_tracking_example.launch.py\n'}
+[50.287859] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/share/moveit_servo/launch/servo_example.launch.py\n'}
+[50.292421] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/share/moveit_servo/config/demo_rviz_config.rviz\n'}
+[50.296469] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/share/moveit_servo/config/demo_rviz_pose_tracking.rviz\n'}
+[50.302272] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/share/moveit_servo/config/panda_simulated_config.yaml\n'}
+[50.307499] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/share/moveit_servo/config/panda_simulated_config_pose_tracking.yaml\n'}
+[50.312353] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/share/moveit_servo/config/pose_tracking_settings.yaml\n'}
+[50.316861] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/share/moveit_servo/environment/library_path.sh\n'}
+[50.321737] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/share/moveit_servo/environment/library_path.dsv\n'}
+[50.326279] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/share/ament_index/resource_index/package_run_dependencies/moveit_servo\n'}
+[50.332386] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/share/ament_index/resource_index/parent_prefix_path/moveit_servo\n'}
+[50.336067] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/share/moveit_servo/environment/ament_prefix_path.sh\n'}
+[50.340304] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/share/moveit_servo/environment/ament_prefix_path.dsv\n'}
+[50.345868] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/share/moveit_servo/environment/path.sh\n'}
+[50.354842] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/share/moveit_servo/environment/path.dsv\n'}
+[50.361343] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/share/moveit_servo/local_setup.bash\n'}
+[50.365932] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/share/moveit_servo/local_setup.sh\n'}
+[50.371144] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/share/moveit_servo/local_setup.zsh\n'}
+[50.375377] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/share/moveit_servo/local_setup.dsv\n'}
+[50.379541] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/share/moveit_servo/package.dsv\n'}
+[50.381637] (-) TimerEvent: {}
+[50.385508] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/share/ament_index/resource_index/packages/moveit_servo\n'}
+[50.392557] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/share/ament_index/resource_index/rclcpp_components/moveit_servo\n'}
+[50.394930] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/share/moveit_servo/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[50.401311] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/share/moveit_servo/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[50.405605] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/share/moveit_servo/cmake/moveit_servoConfig.cmake\n'}
+[50.410042] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/share/moveit_servo/cmake/moveit_servoConfig-version.cmake\n'}
+[50.414520] (moveit_servo) StdoutLine: {'line': b'-- Symlinking: /home/robot/code/ur5_simulation/install/moveit_servo/share/moveit_servo/package.xml\n'}
+[50.418555] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/robot/code/ur5_simulation/install/moveit_servo/lib/libmoveit_servo_lib.so.2.5.7\n'}
+[50.421192] (moveit_servo) StdoutLine: {'line': b'-- Set runtime path of "/home/robot/code/ur5_simulation/install/moveit_servo/lib/libmoveit_servo_lib.so.2.5.7" to ""\n'}
+[50.421265] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/robot/code/ur5_simulation/install/moveit_servo/lib/libmoveit_servo_lib.so\n'}
+[50.421295] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/robot/code/ur5_simulation/install/moveit_servo/lib/libmoveit_servo_lib_parameters.so.2.5.7\n'}
+[50.421320] (moveit_servo) StdoutLine: {'line': b'-- Set runtime path of "/home/robot/code/ur5_simulation/install/moveit_servo/lib/libmoveit_servo_lib_parameters.so.2.5.7" to ""\n'}
+[50.421342] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/robot/code/ur5_simulation/install/moveit_servo/lib/libmoveit_servo_lib_parameters.so\n'}
+[50.421367] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/robot/code/ur5_simulation/install/moveit_servo/lib/libpose_tracking.so\n'}
+[50.421388] (moveit_servo) StdoutLine: {'line': b'-- Set runtime path of "/home/robot/code/ur5_simulation/install/moveit_servo/lib/libpose_tracking.so" to ""\n'}
+[50.421407] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/robot/code/ur5_simulation/install/moveit_servo/lib/libservo_node.so\n'}
+[50.421425] (moveit_servo) StdoutLine: {'line': b'-- Set runtime path of "/home/robot/code/ur5_simulation/install/moveit_servo/lib/libservo_node.so" to ""\n'}
+[50.422023] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/robot/code/ur5_simulation/install/moveit_servo/lib/libservo_controller_input.so\n'}
+[50.422770] (moveit_servo) StdoutLine: {'line': b'-- Set runtime path of "/home/robot/code/ur5_simulation/install/moveit_servo/lib/libservo_controller_input.so" to ""\n'}
+[50.423037] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/robot/code/ur5_simulation/install/moveit_servo/share/moveit_servo/cmake/export_moveit_servoExport.cmake\n'}
+[50.423102] (moveit_servo) StdoutLine: {'line': b'-- Installing: /home/robot/code/ur5_simulation/install/moveit_servo/share/moveit_servo/cmake/export_moveit_servoExport-release.cmake\n'}
+[50.425327] (moveit_servo) CommandEnded: {'returncode': 0}
+[50.434083] (moveit_servo) JobEnded: {'identifier': 'moveit_servo', 'rc': 0}
+[50.434385] (-) EventReactorShutdown: {}

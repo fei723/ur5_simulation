@@ -1,0 +1,1 @@
+/home/robot/code/ur5_simulation/build/data_collection/ament_cmake_core/data_collectionConfig-version.cmake
